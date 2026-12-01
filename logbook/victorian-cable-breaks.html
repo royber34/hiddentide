@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>When the telegraph cables broke: rescuing the Electrical Review's interruption lists, 1888-1899 - Hidden Tide</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="description" content="Two AI readers copied every list of cable interruptions the Electrical Review printed in 1888-1899, blind to each other, and agreed on 99.85% of down dates: 346 interruptions, half of those with both dates back in service within 12 days as notified. The lists fail our completeness checks: a rival journal carries only 58% of the Review's breaks of 1897-1899.">
+<meta name="keywords" content="submarine telegraph cables, cable interruptions, Electrical Review, The Electrician, data rescue, Victorian, repair times, Milne, Benest, Hidden Tide">
+<meta name="author" content="Hidden Tide">
+<meta name="theme-color" content="#030f1c">
+<meta property="og:title" content="When the telegraph cables broke: rescuing the Electrical Review's interruption lists, 1888-1899">
+<meta property="og:description" content="346 dated Victorian cable interruptions, copied twice by AI and checked. The readers agree almost everywhere; the Review was probably one partial channel of the Berne bureau's notices, so by our own rules the record is not validated.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://hiddentide.com/logbook/victorian-cable-breaks.html">
+<meta property="og:site_name" content="Hidden Tide">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://hiddentide.com/logbook/victorian-cable-breaks.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "When the telegraph cables broke: rescuing the Electrical Review's interruption lists, 1888-1899",
+  "description": "A data rescue of the submarine telegraph cable interruption lists printed by the Electrical Review, London, with two blind AI transcriptions, checks of the copying and of completeness, and what the record can and cannot be used for.",
+  "author": {"@type": "Person", "name": "Roy Bernheim"},
+  "publisher": {"@type": "Organization", "name": "Hidden Tide"},
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "mainEntityOfPage": "https://hiddentide.com/logbook/victorian-cable-breaks.html",
+  "keywords": "telegraph cables, cable breaks, data rescue, history of technology"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"What are the Electrical Review's cable interruption lists?","acceptedAnswer":{"@type":"Answer","text":"From 1888 to 1899 the Telegraphic Journal and Electrical Review (London) printed monthly, annual and weekly tables naming each submarine telegraph cable section reported down, the day it went down and the day it was repaired. Hidden Tide copied all 183 lists into one table of 346 distinct cable interruptions."}},
+    {"@type":"Question","name":"How reliable is the copied record?","acceptedAnswer":{"@type":"Answer","text":"Two AI readers working apart, two models of one family, agreed on 99.85% of down dates and 100% of repair dates, and the 115 annual-table rows that print day counts fit the dates; no human has compared a row with a scan. The lists are incomplete: The Electrician lists only 58% of the Review's breaks of 1897-1899, and the Review holds only 11 of 23 breaks Milne (1897) listed for weeks it covers. By the rules fixed before the readers began it may not be called validated, and it prints no causes."}}
+  ]
+}
+</script>
+<style>
+  :root{--surface:#8fd4e8;--photic:#3aa6c9;--twilight:#0e3f63;--deep:#07243b;--abyss:#030f1c;--ink:#062033;--paper:#eaf4f8;--biolum:#3ef2d1;--jelly:#ff5db1;--lantern:#ffd166;}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;scroll-padding-top:64px;}
+  body{font-family:'IBM Plex Sans',system-ui,sans-serif;color:var(--paper);background:var(--abyss);line-height:1.7;padding-top:44px;}
+  #topnav{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem clamp(1rem,4vw,2rem);background:rgba(3,15,28,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(62,242,209,.14);font-family:'JetBrains Mono',monospace;font-size:.76rem;}
+  #topnav a{border-bottom:none;color:rgba(234,244,248,.82);}
+  #topnav a:hover{color:#fff;}
+  #topnav .brand{color:var(--biolum);font-weight:500;}
+  #topnav .navlinks{display:flex;gap:1.1rem;flex-wrap:wrap;justify-content:flex-end;}
+  @media (max-width:600px){#topnav{font-size:.68rem;padding:.5rem .8rem;} #topnav .navlinks{gap:.7rem;}}
+  a{color:var(--biolum);text-decoration:none;border-bottom:1px solid rgba(62,242,209,.35);}
+  a:hover{color:#fff;border-color:#fff;}
+  h1,h2,h3,.disp{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.14;font-weight:700;letter-spacing:-.02em;}
+  .mono{font-family:'JetBrains Mono',monospace;}
+  #bg{position:fixed;inset:0;z-index:-1;background:linear-gradient(to bottom,#0e3f63 0%,#07243b 40%,#030f1c 100%);}
+  .wrap{max-width:820px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2.4rem);}
+  header{padding:clamp(3rem,7vw,6rem) 0 2rem;}
+  .back{font-family:'JetBrains Mono',monospace;font-size:.76rem;letter-spacing:.06em;border:none;}
+  .eyebrow{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--jelly);margin:1.8rem 0 .6rem;}
+  h1{font-size:clamp(2rem,6vw,3.6rem);margin-bottom:1rem;}
+  .lede{font-size:clamp(1.05rem,1.8vw,1.25rem);color:rgba(234,244,248,.85);max-width:62ch;}
+  .byline{font-family:'JetBrains Mono',monospace;font-size:.74rem;color:rgba(234,244,248,.5);margin-top:1.2rem;letter-spacing:.04em;}
+  section{padding:2.2rem 0;border-top:1px solid rgba(62,242,209,.1);}
+  h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--lantern);margin-bottom:.4rem;}
+  h2 .num{font-family:'JetBrains Mono',monospace;font-size:.7em;color:var(--biolum);opacity:.6;margin-right:.5rem;}
+  h3{font-size:1.12rem;margin:1.2rem 0 .3rem;}
+  p{margin:.9rem 0;color:rgba(234,244,248,.86);}
+  em{color:rgba(234,244,248,.95);}
+  .tldr{background:rgba(62,242,209,.05);border:1px solid rgba(62,242,209,.16);border-radius:10px;padding:1.2rem 1.4rem;margin:1.4rem 0;}
+  .tldr strong{color:var(--biolum);}
+  .rule{background:rgba(255,93,177,.07);border:1px solid rgba(255,93,177,.24);border-radius:10px;padding:1.2rem 1.4rem;margin:1.2rem 0;}
+  .rule strong{color:var(--jelly);}
+  .honest{background:rgba(255,209,102,.06);border:1px solid rgba(255,209,102,.22);border-radius:10px;padding:1.2rem 1.4rem;margin:1.2rem 0;}
+  .honest strong{color:var(--lantern);}
+  .stat{background:rgba(14,63,99,.34);border:1px solid rgba(62,242,209,.14);border-radius:10px;padding:1.1rem 1.25rem;margin:.9rem 0;}
+  .stat .big{font-family:'Space Grotesk',sans-serif;font-size:1.7rem;color:var(--biolum);font-weight:700;}
+  .stat .lbl{font-size:.9rem;color:rgba(234,244,248,.82);}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.2rem 0;}
+  @media (max-width:640px){.grid3{grid-template-columns:1fr;}}
+  .rating{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--abyss);background:var(--biolum);border-radius:5px;padding:.28rem .6rem;font-weight:500;}
+  ul{margin:.6rem 0 .6rem 1.2rem;} li{margin:.4rem 0;color:rgba(234,244,248,.86);}
+  .pull{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.3rem,2.6vw,1.7rem);line-height:1.3;color:var(--paper);border-left:3px solid var(--jelly);padding-left:1.1rem;margin:1.8rem 0;font-weight:500;}
+  .fig{margin:1.7rem 0;}
+  .fig img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid rgba(62,242,209,.18);}
+  .fig figcaption{font-family:'JetBrains Mono',monospace;font-size:.74rem;color:rgba(234,244,248,.55);margin-top:.6rem;line-height:1.5;}
+  .fig.page img{max-width:520px;margin:0 auto;}
+  blockquote{font-family:'JetBrains Mono',monospace;font-size:.86rem;color:rgba(234,244,248,.82);background:rgba(3,15,28,.5);border-left:2px solid var(--lantern);padding:.9rem 1.1rem;margin:1.1rem 0;border-radius:0 8px 8px 0;}
+  footer{padding:3rem 0 4rem;border-top:1px solid rgba(62,242,209,.1);font-family:'JetBrains Mono',monospace;font-size:.74rem;color:rgba(234,244,248,.45);}
+  .cite{font-family:'JetBrains Mono',monospace;font-size:.74rem;color:rgba(234,244,248,.6);}
+  .src{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;border-radius:4px;padding:.1rem .4rem;margin-right:.45rem;vertical-align:middle}
+  .src.theirs{border:1px solid var(--lantern);color:var(--lantern)}
+  .src.ours{background:var(--biolum);color:var(--abyss)}
+  .src.mixed{border:1px solid var(--biolum);color:var(--biolum)}
+  .draftbanner{display:block;background:var(--jelly);color:var(--abyss);font-family:'JetBrains Mono',monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:.5rem 1rem;font-weight:500;border-radius:6px;margin-bottom:1.4rem;}
+</style>
+</head>
+<body>
+<nav id="topnav">
+  <a class="brand" href="/index.html">&#8776; Hidden Tide</a>
+  <div class="navlinks">
+    <a href="/index.html#newly">the 42</a>
+    <a href="/index.html#zero">Category Zero</a>
+    <a href="/roster.html">the roster</a>
+    <a href="/logbook/">the logbook</a>
+    <a href="/method.html">the manual</a>
+  </div>
+</nav>
+<div id="bg"></div>
+
+<header><div class="wrap">
+  <a class="back" href="/index.html">&#8592; back to the Guide</a>
+  <div class="eyebrow">Logbook &#183; entry 08 &#183; Victorian cable breaks, a data rescue</div>
+  <h1>When the telegraph cables broke</h1>
+  <p class="lede"><strong>In short: we turned the cable-break lists the Electrical Review, a London weekly, printed in 1888-1899 into a free table of 346 dated undersea cable interruptions; of the outages whose end was printed, half were over within 12 days.</strong> Why it matters: cable breaks are among the oldest dated records of what happens on the deep sea floor, and in the literature we searched we found no systematic table of these lists. Use it as an index of when named cables were reported down, and check any row you rely on against its linked scan: two AI readers copied the lists almost identically, no human has checked a row yet, and the lists are incomplete (a rival journal carries only 58% of the same breaks), so the table cannot count how often cables broke. Before the readers began we set four tests: the record passed the two on copying and failed the two on completeness, so by our own rules we do not call it validated. <span class="rating">Guide rating: copying, two AI readers agree; lists incomplete; not validated by our own rules</span></p>
+  <p class="byline">By Roy Bernheim, working with AI agents. The approach and final decisions are his.</p>
+  <p class="byline" style="margin-top:.3rem">Hidden Tide &#183; the logbook &#183; 2026</p>
+</div></header>
+
+<section><div class="wrap">
+  <div class="tldr">
+    <p style="margin-top:0"><strong>The one-paragraph version.</strong> Two AI readers, Claude Opus and Claude Sonnet, copied all 183 interruption lists the Review printed in 1888-1899, 2,214 rows each, from scans of the journal. They agree on <strong>99.85%</strong> of down dates and on all 407 repair dates. They are two models of one family and could share blind spots. The only check against the printed page itself is the annual tables, which print how many days each break lasted: 112 of 115 rows fit the copied dates. No human has compared a single row with a scan. After merging repeats, the record holds <strong>346</strong> cable interruptions. Of those with both dates printed, half were back in service, as notified, within <strong>12 days</strong>. One section, Para-Maranham on the coast of Brazil, was listed 18 times. The record can show when named cables were reported down and for how long; it cannot give a full count of breaks, and it never says what caused one.</p>
+    <p style="margin-bottom:0"><strong>Four terms.</strong> A <em>section</em> is a length of cable named by its two landing places, such as Trinidad-Demerara. An <em>interruption</em> runs from the day a list says a section went down to the day it says service returned. A <em>weekly carry-over</em> is the same interruption printed again each week until it is cleared; we merge those into one. Some breaks were still unrepaired when a list last mentioned them. Counting only the finished repairs would make repairs look faster than they were, so we also give a corrected estimate (statisticians call it Kaplan-Meier).</p>
+  </div>
+  <div class="tldr">
+    <p style="margin-top:0"><strong>What comes from where.</strong></p>
+    <p><strong>From the published work</strong></p>
+    <ul>
+      <li>The lists themselves, printed by the Review in 1888-1899 and scanned on archive.org (for example the <a href="https://archive.org/details/sim_electrical-review_1890-08-22_27_665" target="_blank" rel="noopener">issue of 22 August 1890</a>, which holds the 1888-1889 annual table), and The Electrician's weekly tables of 1897-1899.</li>
+      <li>The seismologist John Milne's 1897 lists of dated interruptions (<a href="https://doi.org/10.2307/1774597" target="_blank" rel="noopener">Milne, 1897</a>), the cable engineer H. Benest's places of repeated breaks (<a href="https://doi.org/10.2307/1774451" target="_blank" rel="noopener">Benest, 1899</a>) and a repair-voyage rate from company archives (<a href="https://etheses.whiterose.ac.uk/31724/" target="_blank" rel="noopener">Moyle, 2015</a>).</li>
+    </ul>
+    <p><strong>Our own checks</strong></p>
+    <ul>
+      <li>Two blind AI transcriptions of every list, a third AI reading of the 21 disputed values, and the merging of repeats into 346 interruptions.</li>
+      <li>Four checks with pass bars, written down before the two blind readers began. A 132-row design pilot came first: it included the whole 1888-1889 annual table and had already shown most of that table's results (methods).</li>
+      <li>A script checks every number on this page against our output files.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">00</span>What the lists are</h2>
+  <p>By the 1880s, undersea telegraph cables tied the continents together, and they broke. The Review printed what was known under headings such as "Recent Interruptions and Repairs to Submarine Cables and Land Lines". Each line names a section, the day it was interrupted and, once cleared, the day it was repaired. Monthly lists ran in 1888-1891, 1895 and 1899. An annual table printed in August 1890 gave the breaks of 1888 and 1889 with each company's cable length. The weekly tables, printed in 1893 and from 1897, carried every interruption still open, so one break reappears week after week. The lists sort entries into cables, land lines and river cables; we keep the journals' own labels. The Review named its source at least once: a list of April 1888 is headed "From the Journal Telegraphique of Berne", the bulletin of the international telegraph bureau. That bulletin is itself a systematic list of the time.</p>
+  <figure class="fig">
+    <img src="/logbook/img/victorian-cable-breaks/fig0-printed-list.jpg" loading="lazy" alt="Crop of a printed table headed Telegraphic Interruptions and Repairs, with columns Cables and Landlines, Down and Repaired. Each line names a cable or land line, gives the date it went down, such as Feb. 10th, 1899 for Paramaribo-Cayenne, and gives a repair date only where one was known, such as April 10th, 1899. Most repair cells hold only dots.">
+    <figcaption>A weekly table as printed in The Electrical Review, vol. 44, no. 1,116, 14 April 1899, p. 603. Most repair cells are empty: the break was still open. Scan: archive.org; the 1899 page is public domain.</figcaption>
+  </figure>
+  <p>Why rescue them? Cable breaks are one of the oldest dated records of what happens on the sea floor. In 1952 Heezen and Ewing read the order in which cables failed off the Grand Banks in 1929 as the track of a fast underwater sediment flow (<a href="https://doi.org/10.2475/ajs.250.12.849" target="_blank" rel="noopener">Heezen and Ewing, 1952</a>), and a later review notes that historical break databases are incomplete (<a href="https://doi.org/10.5670/oceanog.2014.40" target="_blank" rel="noopener">Carter et al., 2014</a>). In the literature our scout searched we found no published table of these interruptions built from the trade-journal lists. The closest sources are the Berne bulletin itself and Moyle's 2015 thesis, whose attached data spreadsheet we did not open.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">01</span>Four tests, set before the readers began</h2>
+  <p>Before the two readers started, we wrote down four tests and the score each had to reach. Two test the copying. <strong>V1</strong>: do the two readers, working apart, copy the same dates? <strong>V2</strong>: in the annual tables, which print how many days each break lasted, do the copied dates give the same count? Two test completeness. <strong>V3</strong>: does a rival weekly, The Electrician, list the same breaks? <strong>V4</strong>: does the Review list the breaks that Milne collected for his 1897 study? Our rule allows the word "validated" only if V1, V2 and V3 pass.</p>
+  <figure class="fig">
+    <img src="/logbook/img/victorian-cable-breaks/fig1-checks.png" loading="lazy" alt="Scorecard of five horizontal bars, each against a gold tick marking its pass bar. Teal, passing: two readers give the same down date, 1,328 of 1,330; the same repair date, 407 of 407; printed day counts fit the dates, 112 of 115. Pink, failing: The Electrician also lists the break, 81 of 140, against a bar of 85%; the Review lists Milne's breaks, 11 of 23, against a bar of 70%.">
+    <figcaption>Our analysis. The bars were written down before the two blind readers began. V2's bar (90%) was set after a design pilot of 132 rows that had seen the whole 1888-1889 annual table and found 93% of its day counts exact. V3 covers 1897-1899 only. Five of V4's 12 misses are one section. V1's row-count and section checks and V3's date check also pass (methods).</figcaption>
+  </figure>
+  <p>The record passed the two copying tests and failed the two completeness tests, so we do not call it validated.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">02</span>How the copying held up</h2>
+  <p>Claude Opus and Claude Sonnet each received the same written brief and the same page images. Each copied every entry of every list, 2,214 rows from 182 lists (the 183rd turned out to be a letter with no table), and each output was logged before any comparison.</p>
+  <div class="grid3">
+    <div class="stat"><div class="big">99.85%</div><div class="lbl"><span class="src ours">our analysis</span>down dates the two readers copied identically (1,328 of 1,330 cable rows; bar 95%)</div></div>
+    <div class="stat"><div class="big">100%</div><div class="lbl"><span class="src ours">our analysis</span>repair dates copied identically (407 of 407; bar 95%)</div></div>
+    <div class="stat"><div class="big">112 of 115</div><div class="lbl"><span class="src ours">our analysis</span>annual-table rows whose printed day count fits the copied dates within 2 days (97.4%; bar 90%)</div></div>
+  </div>
+  <p>The two date disagreements were both worn year digits, and the readers differed on 19 section spellings. A third AI reading of the image, told neither reader's name, settled all 21 disputed values: 17 in favour of the Opus reader and 4 in favour of the Sonnet reader, with both disputed dates going the Opus reader's way.</p>
+  <p>Agreement shows consistency more than accuracy. The two readers are models of one family and could misread a worn digit or a ditto mark the same way. The only test against the page itself is V2, which covers the 115 annual-table rows of about 1,330 cable rows; the weekly tables have no independent date check. The three V2 rows outside 2 days were not looked at again on the image, and no human has compared a row with a scan.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">03</span>What the completeness tests measure</h2>
+  <p>We compared the Review with a rival journal, The Electrician, which printed its own weekly tables from May 1897 to October 1899. For 140 breaks the rival could have printed, it printed only 81 (58%). We had wanted at least 85%. The 58% shows that the two journals printed different subsets; by itself it does not say which list is closer to the full set of breaks. A third AI reader copied the Electrician's 118 tables, 536 rows, from the scan's machine-read text. Of the 81 matched within a day, 74 share the exact date. Of the 59 missing, 50 have no Electrician row for that section within 60 days, so most are entries the Electrician never printed.</p>
+  <p>Milne, a seismologist, gathered dated cable interruptions in 1897. From his paper we took 69, dated from 1888 on, that he marked as coinciding with recorded earth movements or put down to an earthquake. For 23, a Review list was printed within 45 days, so the Review could have carried them. It carries 11 (48%, against a bar of 70%). Several misses repeat one section within days: five are Santa Elena-Buenaventura on the Pacific coast of South America, four of them within 15 days of each other, and two are Port Darwin-Java on consecutive days. Counting each cluster of one section within 15 days only once still leaves the Review well short of the bar.</p>
+  <div class="grid3">
+    <div class="stat"><div class="big">58%</div><div class="lbl"><span class="src ours">our analysis</span>Review breaks of 1897-1899 that The Electrician also lists (81 of 140; 95% interval 49% to 66%, added after review)</div></div>
+    <div class="stat"><div class="big">11 of 23</div><div class="lbl"><span class="src mixed">Milne's list, our analysis</span>of Milne's breaks the Review could have shown (48%; 95% interval 27% to 69%, added after review)</div></div>
+  </div>
+  <p>Both journals probably reprinted the same Berne notices, and Milne names those notices as a main source of his own lists. So V3 and V4 largely measure what each compiler chose to reprint from one stream, and neither can confirm that a break happened or say what caused it. That is itself a finding: the Review was probably one partial channel of the Berne notices.</p>
+  <p class="pull">The Review was probably one partial channel of the Berne notices. Anyone counting Victorian cable breaks needs several sources.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">04</span>What the record holds</h2>
+  <p>After setting aside land lines and Amazon river cables, and merging the weekly carry-overs and the breaks that appear in more than one kind of list, the cable rows come to 350 interruptions. Four with a date in 1896 are left out of every analysis, because that year is reserved for another of our tests. That leaves 346, including 3 that began in 1887 and appear in the 1888-1889 table.</p>
+  <figure class="fig">
+    <img src="/logbook/img/victorian-cable-breaks/fig2-years.png" loading="lazy" alt="Bar chart titled &quot;Interruptions per year depend on how many months the lists cover&quot;, with the subtitle &quot;Compare each bar with the coverage strip below it&quot;. Cable interruptions by the year they began, 1887 to 1899: 3, 42, 38, 44, 18, no list for 1892, 11, 3, 27, then 1896 hatched and set aside, then 58, 50 and 49. Below, a strip of twelve months per year: every month is covered by a list in 1897 to 1899; 1888 to 1890 are covered by monthly lists and annual tables; 1891, 1893 and 1895 have a few months; 1892 and 1894 have none.">
+    <figcaption>Our analysis. Bars: interruptions by the year they began; bar height follows how many months the lists cover. Strip: months in which the Review printed a list (teal), months covered only by an annual table (blue), and months with no list (dark). Low bars in 1891-1895 follow the gaps in the lists.</figcaption>
+  </figure>
+  <p>The yearly counts follow the lists more than the sea. The weekly tables of 1897-1899 alone carry 157 of the 346. Set aside from the cable record, and kept in their own file: 721 land-line rows (331 interruptions) and 227 river-cable rows (7 interruptions).</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">05</span>How long sections stayed out of service</h2>
+  <p>These durations are times out of service as notified: a section counts as back when a list says so, and service could return by rerouting or over a second cable as well as by a repair ship.</p>
+  <figure class="fig">
+    <img src="/logbook/img/victorian-cable-breaks/fig3-repairs.png" loading="lazy" alt="Chart titled &quot;Half were back in service within 12 days, as notified&quot;. Two step curves of the share of cable interruptions still out of service, as notified, against days since the section was reported down, 0 to 120 days. The gold curve, interruptions back in service by their last listing, crosses 50% at 12 days. The teal curve, which also counts the 37 still listed as out, crosses 50% at 14 days and sits higher, with 14% still out after 60 days.">
+    <figcaption>Our analysis. Gold: the 306 interruptions with both dates printed. Teal: a Kaplan-Meier estimate that also uses the 37 still listed as out when the lists last mention them. The axis stops at 120 days; 8 completed outages lasted longer.</figcaption>
+  </figure>
+  <div class="grid3">
+    <div class="stat"><div class="big">12 days</div><div class="lbl"><span class="src ours">our analysis</span>median time out of service, as notified, for the 306 with both dates (half within 6 to 28 days)</div></div>
+    <div class="stat"><div class="big">14 days</div><div class="lbl"><span class="src ours">our analysis</span>median including those still listed as out (Kaplan-Meier, 6 to 34 days)</div></div>
+    <div class="stat"><div class="big">14%</div><div class="lbl"><span class="src ours">our analysis</span>still out after 60 days (Kaplan-Meier; 8.8% of completed outages lasted that long)</div></div>
+  </div>
+  <p>About a third came back within a week (35.3% of completed outages). The Pacific coast of South America had the shortest median, 5 days (14 interruptions); the North Atlantic and Europe the longest, 19 days (25 with the open ones counted). The longest completed outage is Puerto Plata-Martinique in the West Indies, 579 days, whose repair date the list misprinted as 1987.</p>
+  <p><strong>Sensitivity, added after review.</strong> The figures above keep three dating artefacts that our rules produced (section 09). Without the two misdated events and the split Brest-St Pierre outage, the medians stay at 12 and 14 days and the share still out after 60 days falls to 13%.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">06</span>The sections that broke again and again</h2>
+  <figure class="fig">
+    <img src="/logbook/img/victorian-cable-breaks/fig4-sections.png" loading="lazy" alt="Horizontal bar chart titled &quot;Some sections failed again and again&quot;, showing the 23 sections listed with five or more interruptions. Para-Maranham leads with 18, then Trinidad-Demerara 12, San Thome-Loanda 9, Ceara-Pernambuco and Mozambique-Lourenco Marques 8 each, and five sections with 7. One bar, Chorillos-Mollendo with 6, is gold: it passes a place Benest named in 1899 for repeated breaks.">
+    <figcaption>Our analysis. Counts of distinct interruptions per section, all list years pooled; the lists cover the equivalent of 6.75 full years. Small grey text: the region we assigned.</figcaption>
+  </figure>
+  <p>Para-Maranham, along the north coast of Brazil, was listed with 18 interruptions, 2.67 for every year the lists cover; Trinidad-Demerara with 12 and San Thome-Loanda, off West Africa, with 9. In all, 43 sections have 3 or more. Benest, a cable engineer, described in 1899 cables breaking repeatedly where they cross submarine gullies and river outlets. Two of the 43 pass places he named: Chorillos-Mollendo in Peru (6 interruptions, Pescadores point) and Santa Elena-Paita (4, Talara point); he did not name the other 41.</p>
+  <p>These counts are descriptive. Some sections had two cables (the Trinidad-Demerara rows cover cables of 1871 and 1891), and a section can top the list for being long, old, shallow or well reported; the lists print no lengths for single sections.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">07</span>Rates and seasons</h2>
+  <p>Only the 1888-1889 annual table prints each company's cable length: 19 companies, 91,651 nautical miles, and 70 interruptions in two years, or 0.38 per 1,000 nautical miles a year (95% interval 0.30 to 0.48). Moyle, whose 2015 thesis studied the archives of the Eastern Telegraph Company and the Telegraph Construction and Maintenance Company, reports about one repair voyage a year for every 500 nautical miles, or 2 per 1,000; we read only his abstract. The two are different quantities, and the gap, about fivefold, is larger than the differences between our sources alone would suggest. In our analysis of the same table, the company listed as Eastern has a rate of 0.16 and Western and Brazilian 2.26.</p>
+  <p>By month, the 343 interruptions with a down month range from 22 in March to 37 in December, with no clear seasonal pattern (p = 0.69 against equal days per month). One region looks uneven on paper: 14 of the 53 Red Sea, East Africa and Indian Ocean interruptions began in May. Five of those 14 began on just two days, the lists cover some months better than others, and the counts are small. The test gives p = 0.003, about 0.02 after a Bonferroni correction for the seven regions compared, and it treats the 14 as independent, which they are not. We list it only as a pattern for someone to check against other sources.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">08</span>What the record can and cannot be used for</h2>
+  <p><strong>Good for:</strong> when a named section was reported down and back in service, as printed; times out of service; which sections the lists show breaking again and again; and a dated list to check against the Berne bulletin, The Electrician or company archives. The years 1897-1899, with a table nearly every week, are the most complete.</p>
+  <p><strong>Not good for:</strong> a full count of breaks, so rates are floors; comparing years without allowing for the gaps in the lists; repair-ship times; causes and positions, since none of the 1,265 cable rows prints either; seasonal claims; and anything in 1896.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">09</span>The part where we try to talk you out of it</h2>
+  <div class="honest">
+    <ul>
+      <li style="margin-top:0"><strong>Not validated, and the bars came after a pilot.</strong> Two of the four checks failed. The bars were fixed before the blind readers began, after a 132-row design pilot that included the whole 1888-1889 annual table and had already shown 66 of its 71 day counts exact (93%), the 0.38 rate, a 12-day median and the gap to Moyle. The readers never saw the pilot; its designer did.</li>
+      <li><strong>AI agents did the work.</strong> AI agents read the lists, settled the disputed values, built the record, ran the analysis and drafted this text with Roy. No human expert has reviewed it yet.</li>
+      <li><strong>The readers shared a scratch folder.</strong> Both readers' agents worked in one shared temporary folder, where two scripts holding the first batch's rows sat for a while. We audited every reader's notes: no reader reports opening the other's rows, and the files were later moved into each reader's own folder.</li>
+      <li><strong>Rules applied as written left three dating errors.</strong> Our merging rule takes the earliest printed down date. A weekly table of December 1898 printed 1888 for a Dartmouth-Guernsey break, and one of March 1898 printed 1893 for Gibraltar-Tangier, so both carry down dates years too early (3,666 and 1,835 days out). The Brest-St Pierre cable of 1869 appears as two open outages, down in 1893 and in 1895, probably one outage printed with two years. All three are flagged and kept in the headline figures; section 05 gives the effect of removing them.</li>
+      <li><strong>The Electrician was read from machine-read text.</strong> Its page images were not fetched, and OCR errors can only lower its agreement.</li>
+      <li><strong>Merging can join or split.</strong> 19 interruptions were joined by a 3-day rule and 10 by a rule for down dates that shift between weekly tables.</li>
+      <li><strong>What we left out.</strong> Land lines and river cables are set aside. Dates in 1896 are left out of every analysis because that year is reserved for another of our tests. The lists of 1900-1909 are sealed for a possible later test and were not read.</li>
+      <li><strong>Our process slipped once.</strong> While gathering the scans, an agent ran two download loops at once, against our rules; the duplicates were deleted, and some later material our seals had missed was sealed before any reading began. Our rules are dated in our logs, with no public registry.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">10</span>What it means, and how to check us</h2>
+  <p>Two AI readers working apart agree on almost every date in the Review's lists, and the journal's own day counts back them up where they exist. What they copied is probably one partial channel of the Berne notices: The Electrician lacks about four in ten of the Review's breaks of 1897-1899, and the Review lacks about half of the breaks Milne listed for weeks it covers. The 346 interruptions are a dated, checkable index of notified outages for anyone studying Victorian cables or the sea floor they crossed, best used alongside the Berne bulletin, The Electrician and company records.</p>
+  <p>Milne and Benest saw in these breaks a record worth keeping, and their papers made two of our checks possible. We read only the abstract of J. T. B. Moyle's thesis; if we have its figure or anyone's work wrong, we will correct it here, and we would value the view of anyone who knows these records.</p>
+  <p><strong>Download the tables.</strong> <a href="/logbook/data/victorian-cable-breaks/cable-interruptions-1888-1899-rows.csv">Every printed entry</a> (one row per line of a printed list, with the issue, the printed page and a link to the scanned page on archive.org, so you can check any row against the page in a minute) and <a href="/logbook/data/victorian-cable-breaks/cable-interruptions-1888-1899-events.csv">the merged interruptions</a>, with a <a href="/logbook/data/victorian-cable-breaks/README.txt">short guide to the columns</a>. Cables, land lines and river cables are all included, marked by kind. Entries whose break date falls in 1896 are left out, as everywhere on this page. No human has yet checked a row against the page, so please check any row you rely on, and tell us about errors at <a href="mailto:hello@hiddentide.com">hello@hiddentide.com</a>. The tables are released under CC BY 4.0; the source pages are public domain. The scripts and the dated rules behind every number are available on request at the same address.</p>
+  <p style="margin-top:1.6rem"><a href="/logbook/where-the-seamounts-are.html">&#8592; Previous entry: Where exactly is the seamount?</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">11</span>Methods, for the curious</h2>
+  <p><strong>Sources.</strong> 183 lists in 180 Review issues, 1888-1899, found by searching the scans' text and listed before reading: monthly lists in 1888-1891, 1895 and 1899, two annual tables printed in August 1890 and January 1891, and weekly tables in 1893 and 1897-1899. There are no lists for 1892 and 1894; no 1896 issue was read. Kind labels are the journals' own; Bolama-Bissao, for example, is a land line in the Review and a cable in The Electrician.</p>
+  <p><strong>Pilot and protocol.</strong> Before the protocol, a design pilot read 132 rows: six weekly tables, two monthly lists and the whole 1888-1889 annual table. It shaped V2's bar and the rate and repair-time descriptions; V1, V3 and V4 had no pilot results on their own measures. The blind readers never saw it.</p>
+  <p><strong>Readers.</strong> Claude Opus 5.5 and Claude Sonnet 5.5, in 12 batches each, copied every printed entry with its printed text, from page images, under a fixed schema. Before matching, 5 rows that one reader built from note lines were set aside by a rule applied to both. V1 bars: row counts equal in at least 95% of lists (182 of 182), and down dates, repair dates and sections each identical in at least 95% of matched cable rows (sections: 1,311 of 1,330, 98.6%, after removing case, spaces and punctuation). Rates are before adjudication.</p>
+  <p><strong>The record.</strong> A gazetteer maps 558 printed spellings to 201 sections. Rows join one event if they share a section and down date, if their down dates are within 3 days, if a later weekly or monthly table moves an open break's down date with no repair printed in between, or if an undated row shares a printed repair date. The event keeps every printed variant and takes the earliest down date. Misprinted or worn dates are kept as printed and resolved from other listings of the same section, or failing that from the issue year.</p>
+  <p><strong>Checks.</strong> V2: printed days against the copied dates, annual tables only. V3: a Review interruption of 1897-1899 is in scope if an Electrician table was printed 0 to 21 days after it, and found if the Electrician lists the same section within 1 day. V4: a Milne interruption is covered if a Review list was printed 0 to 45 days after it, and found if the record has the same section within 3 days; Milne entries with another stated cause, dates before 1888 and 1896 dates were excluded first. The 95% intervals for V3 and V4 are exact binomial intervals, added after review.</p>
+  <p><strong>Descriptions.</strong> Time out of service is the repair date minus the down date, as printed. Breaks with no printed repair are counted as open at their last listing in the Kaplan-Meier estimate. Covered years: months with a list plus all of 1888-1890, 81 months in all. Company rates use exact Poisson intervals. Seasonal comparisons are chi-square tests against equal days per month, reported as description, for all events and for the seven regions with at least 30 interruptions.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <p class="cite">Sources: The Telegraphic Journal and Electrical Review (London), 1888-1899, scans on archive.org, for example <a href="https://archive.org/details/sim_electrical-review_1890-08-22_27_665" target="_blank" rel="noopener">22 August 1890</a>. The Electrician (London), 1897-1899, scans on archive.org. Milne J (1897), "Sub-oceanic changes", <em>Geographical Journal</em> 10: 129-146 and 259-285, <a href="https://doi.org/10.2307/1774597" target="_blank" rel="noopener">doi:10.2307/1774597</a>, <a href="https://doi.org/10.2307/1774771" target="_blank" rel="noopener">doi:10.2307/1774771</a>. Benest H (1899), "Submarine gullies, river outlets, and fresh-water escapes beneath the sea-level", <em>Geographical Journal</em> 14: 394-413, <a href="https://doi.org/10.2307/1774451" target="_blank" rel="noopener">doi:10.2307/1774451</a>. Moyle JTB (2015), "The telegraphic life: maintenance of the system 1850-1914", PhD thesis, University of Leeds, <a href="https://etheses.whiterose.ac.uk/31724/" target="_blank" rel="noopener">etheses.whiterose.ac.uk/31724</a>. Heezen BC, Ewing M (1952), "Turbidity currents and submarine slumps, and the 1929 Grand Banks earthquake", <em>American Journal of Science</em> 250: 849-873, <a href="https://doi.org/10.2475/ajs.250.12.849" target="_blank" rel="noopener">doi:10.2475/ajs.250.12.849</a>. Carter L, Gavey R, Talling PJ, Liu JT (2014), "Insights into submarine geohazards from breaks in subsea telecommunication cables", <em>Oceanography</em> 27(2): 58-67, <a href="https://doi.org/10.5670/oceanog.2014.40" target="_blank" rel="noopener">doi:10.5670/oceanog.2014.40</a>. Analyses: Hidden Tide, November 2026.</p>
+  <p style="margin-top:1.4rem;opacity:.6">The Hitchhiker's Guide to the Ocean's Hidden Data &#183; the logbook. &#183; Hidden Tide &#183; hiddentide.com</p>
+  <p style="margin-top:.5rem;opacity:.55">Behind Hidden Tide: Roy Bernheim. Questions or corrections: <a href="mailto:hello@hiddentide.com" style="color:inherit;border-bottom:1px solid rgba(255,255,255,.3)">hello@hiddentide.com</a></p>
+</div></footer>
+
+</body>
+</html>

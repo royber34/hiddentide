@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Where exactly is the seamount? Checking satellite seamount positions against sonar maps - Hidden Tide</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="description" content="Satellite gravity puts each catalogued seamount on a 1 arc-minute grid. For 245 that ship sonar now covers in the Atlantic and Indian Oceans, the listed position sits typically 1.5 km from the gravity-gradient peak we model from the sonar map, part of it from the grid itself, and 1.7 km from the centre of the top. A first look.">
+<meta name="keywords" content="seamounts, vertical gravity gradient, satellite gravity, SIO 2023 catalogue, SYNBATH, GEBCO, multibeam sonar, seafloor mapping, position accuracy, Hidden Tide">
+<meta name="author" content="Hidden Tide">
+<meta name="theme-color" content="#030f1c">
+<meta property="og:title" content="Where exactly is the seamount? Checking satellite seamount positions against sonar maps">
+<meta property="og:description" content="Almost all the large predicted seamounts we checked are there. Their listed positions sit typically 1.5 km from the modelled gravity-gradient peak, and a seamount's top and gradient peak are themselves about 1.3 km apart. A first look.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://hiddentide.com/logbook/where-the-seamounts-are.html">
+<meta property="og:site_name" content="Hidden Tide">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://hiddentide.com/logbook/where-the-seamounts-are.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Where exactly is the seamount? Checking satellite seamount positions against sonar maps",
+  "description": "A first look at how far SIO 2023 seamount catalogue positions sit from the modelled gravity-gradient peak and the top centre of seamounts that ships later mapped with multibeam sonar, in the Atlantic and Indian Oceans.",
+  "author": {"@type": "Person", "name": "Roy Bernheim"},
+  "publisher": {"@type": "Organization", "name": "Hidden Tide"},
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "mainEntityOfPage": "https://hiddentide.com/logbook/where-the-seamounts-are.html",
+  "keywords": "seamounts, satellite gravity, seafloor mapping, position accuracy"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"Are the seamounts predicted from satellite gravity really there?","acceptedAnswer":{"@type":"Answer","text":"Almost always, where ship sonar now covers them. In 909 newly mapped places holding catalogue seamounts listed at 1,000 m or taller, 23 showed no rise of at least 500 m within 10 km, about the rate seen for real seamounts given catalogue-sized errors."}},
+    {"@type":"Question","name":"How close are the listed seamount positions?","acceptedAnswer":{"@type":"Answer","text":"For 245 seamounts in the SIO 2023 catalogue whose surroundings first appear as ship sonar data in the 2023 or 2024 GEBCO grids, in the Atlantic and Indian Oceans, the listed position sits typically 1.5 km from the gravity-gradient peak we model from the sonar map (95% confidence interval for the median 1.3 to 1.6 km) and 1.7 km from the centre of the seamount's top (1.3 to 2.1 km). Part of that is built into the catalogue's 1 arc-minute format, and a seamount's top and gradient peak are themselves typically 1.3 km apart. We cannot say the 2022 'better than 1 km' sentence is wrong: it states no measure, our modelled peak tends to read high, and cleaner subsets sit near 1 km. This is a first look on the data the method was built on, checked by AI agents."}}
+  ]
+}
+</script>
+<style>
+  :root{--surface:#8fd4e8;--photic:#3aa6c9;--twilight:#0e3f63;--deep:#07243b;--abyss:#030f1c;--ink:#062033;--paper:#eaf4f8;--biolum:#3ef2d1;--jelly:#ff5db1;--lantern:#ffd166;}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;scroll-padding-top:64px;}
+  body{font-family:'IBM Plex Sans',system-ui,sans-serif;color:var(--paper);background:var(--abyss);line-height:1.7;padding-top:44px;}
+  #topnav{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem clamp(1rem,4vw,2rem);background:rgba(3,15,28,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(62,242,209,.14);font-family:'JetBrains Mono',monospace;font-size:.76rem;}
+  #topnav a{border-bottom:none;color:rgba(234,244,248,.82);}
+  #topnav a:hover{color:#fff;}
+  #topnav .brand{color:var(--biolum);font-weight:500;}
+  #topnav .navlinks{display:flex;gap:1.1rem;flex-wrap:wrap;justify-content:flex-end;}
+  @media (max-width:600px){#topnav{font-size:.68rem;padding:.5rem .8rem;} #topnav .navlinks{gap:.7rem;}}
+  a{color:var(--biolum);text-decoration:none;border-bottom:1px solid rgba(62,242,209,.35);}
+  a:hover{color:#fff;border-color:#fff;}
+  h1,h2,h3,.disp{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.14;font-weight:700;letter-spacing:-.02em;}
+  .mono{font-family:'JetBrains Mono',monospace;}
+  #bg{position:fixed;inset:0;z-index:-1;background:linear-gradient(to bottom,#0e3f63 0%,#07243b 40%,#030f1c 100%);}
+  .wrap{max-width:820px;margin:0 auto;padding:0 clamp(1.1rem,4vw,2.4rem);}
+  header{padding:clamp(3rem,7vw,6rem) 0 2rem;}
+  .back{font-family:'JetBrains Mono',monospace;font-size:.76rem;letter-spacing:.06em;border:none;}
+  .eyebrow{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--jelly);margin:1.8rem 0 .6rem;}
+  h1{font-size:clamp(2rem,6vw,3.6rem);margin-bottom:1rem;}
+  .lede{font-size:clamp(1.05rem,1.8vw,1.25rem);color:rgba(234,244,248,.85);max-width:62ch;}
+  .byline{font-family:'JetBrains Mono',monospace;font-size:.74rem;color:rgba(234,244,248,.5);margin-top:1.2rem;letter-spacing:.04em;}
+  section{padding:2.2rem 0;border-top:1px solid rgba(62,242,209,.1);}
+  h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--lantern);margin-bottom:.4rem;}
+  h2 .num{font-family:'JetBrains Mono',monospace;font-size:.7em;color:var(--biolum);opacity:.6;margin-right:.5rem;}
+  h3{font-size:1.12rem;margin:1.2rem 0 .3rem;}
+  p{margin:.9rem 0;color:rgba(234,244,248,.86);}
+  em{color:rgba(234,244,248,.95);}
+  .tldr{background:rgba(62,242,209,.05);border:1px solid rgba(62,242,209,.16);border-radius:10px;padding:1.2rem 1.4rem;margin:1.4rem 0;}
+  .tldr strong{color:var(--biolum);}
+  .rule{background:rgba(255,93,177,.07);border:1px solid rgba(255,93,177,.24);border-radius:10px;padding:1.2rem 1.4rem;margin:1.2rem 0;}
+  .rule strong{color:var(--jelly);}
+  .honest{background:rgba(255,209,102,.06);border:1px solid rgba(255,209,102,.22);border-radius:10px;padding:1.2rem 1.4rem;margin:1.2rem 0;}
+  .honest strong{color:var(--lantern);}
+  .stat{background:rgba(14,63,99,.34);border:1px solid rgba(62,242,209,.14);border-radius:10px;padding:1.1rem 1.25rem;margin:.9rem 0;}
+  .stat .big{font-family:'Space Grotesk',sans-serif;font-size:1.7rem;color:var(--biolum);font-weight:700;}
+  .stat .lbl{font-size:.9rem;color:rgba(234,244,248,.82);}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.2rem 0;}
+  @media (max-width:640px){.grid3{grid-template-columns:1fr;}}
+  .rating{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--abyss);background:var(--biolum);border-radius:5px;padding:.28rem .6rem;font-weight:500;}
+  ul{margin:.6rem 0 .6rem 1.2rem;} li{margin:.4rem 0;color:rgba(234,244,248,.86);}
+  .pull{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.3rem,2.6vw,1.7rem);line-height:1.3;color:var(--paper);border-left:3px solid var(--jelly);padding-left:1.1rem;margin:1.8rem 0;font-weight:500;}
+  .fig{margin:1.7rem 0;}
+  .fig img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid rgba(62,242,209,.18);}
+  .fig figcaption{font-family:'JetBrains Mono',monospace;font-size:.74rem;color:rgba(234,244,248,.55);margin-top:.6rem;line-height:1.5;}
+  .fig.page img{max-width:520px;margin:0 auto;}
+  blockquote{font-family:'JetBrains Mono',monospace;font-size:.86rem;color:rgba(234,244,248,.82);background:rgba(3,15,28,.5);border-left:2px solid var(--lantern);padding:.9rem 1.1rem;margin:1.1rem 0;border-radius:0 8px 8px 0;}
+  footer{padding:3rem 0 4rem;border-top:1px solid rgba(62,242,209,.1);font-family:'JetBrains Mono',monospace;font-size:.74rem;color:rgba(234,244,248,.45);}
+  .cite{font-family:'JetBrains Mono',monospace;font-size:.74rem;color:rgba(234,244,248,.6);}
+  .src{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;border-radius:4px;padding:.1rem .4rem;margin-right:.45rem;vertical-align:middle}
+  .src.theirs{border:1px solid var(--lantern);color:var(--lantern)}
+  .src.ours{background:var(--biolum);color:var(--abyss)}
+  .src.mixed{border:1px solid var(--biolum);color:var(--biolum)}
+  .draftbanner{display:block;background:var(--jelly);color:var(--abyss);font-family:'JetBrains Mono',monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:.5rem 1rem;font-weight:500;border-radius:6px;margin-bottom:1.4rem;}
+</style>
+</head>
+<body>
+<nav id="topnav">
+  <a class="brand" href="/index.html">&#8776; Hidden Tide</a>
+  <div class="navlinks">
+    <a href="/index.html#newly">the 42</a>
+    <a href="/index.html#zero">Category Zero</a>
+    <a href="/roster.html">the roster</a>
+    <a href="/logbook/">the logbook</a>
+    <a href="/method.html">the manual</a>
+  </div>
+</nav>
+<div id="bg"></div>
+
+<header><div class="wrap">
+  <a class="back" href="/index.html">&#8592; back to the Guide</a>
+  <div class="eyebrow">Logbook &#183; entry 07 &#183; satellite seamounts, a first look</div>
+  <h1>Where exactly is the seamount?</h1>
+  <p class="lede"><strong>In short: the satellite-found seamounts we could check are there, but a listed position is typically about 1.5 km from the seamount&#39;s gravity peak as we model it from the ship sonar map (1.7 km from the centre of its top), and about one in ten is more than 4 km away.</strong> Why it matters: many of these underwater mountains have never been surveyed by ship, so anyone sending a ship, a camera or a sampler to one picked from the catalogue should plan a search of a kilometre or two around the listed spot. The catalogue&#39;s makers wrote in 2022 that a seamount&#39;s location can be determined to better than 1 km. On the 245 we checked the typical distance is above 1 km, but part of it comes from the catalogue storing positions on a grid about 1.85 km across, and that sentence gave no measure, so we do not call it wrong. <span class="rating">Guide rating: first look; seamounts there; listed positions typically about 1.5 km from the mapped seamount</span></p>
+  <p class="byline">By Roy Bernheim, working with AI agents. The approach, the judgment, and any mistakes are his.</p>
+  <p class="byline" style="margin-top:.3rem">Hidden Tide &#183; the logbook &#183; 2026</p>
+</div></header>
+
+<section><div class="wrap">
+  <div class="tldr">
+    <p style="margin-top:0"><strong>The one-paragraph version.</strong> Scientists at the Scripps Institution of Oceanography (SIO) and colleagues listed over 43,000 seamounts where the satellite-measured vertical gravity gradient peaks; a 2022 paper by the same group says their "location can be determined to an accuracy of better than 1 km", without stating a measure. We took <strong>245</strong> in the Atlantic and Indian Oceans whose surroundings first appear as ship sonar data in the 2023 or 2024 GEBCO grids. The typical (median) distance from the listed position to the gravity-gradient peak we model from the sonar map is <strong>1.5 km</strong> (95% confidence interval 1.3 to 1.6 km), and to the centre of the seamount&#39;s top <strong>1.7 km</strong> (1.3 to 2.1 km, 221 seamounts). The catalogue stores positions on a grid about 1.85 km across at the equator, the two centres themselves sit typically <strong>1.3 km</strong> apart, and smaller, cleaner groups come close to 1 km, so this result does not settle the 1 km sentence. We built the method on these same data, and only AI agents have reviewed it (no human expert yet; we did not contact the catalogue authors before publishing), so this is a first look.</p>
+    <p style="margin-bottom:0"><strong>Four terms.</strong> A <em>listed position</em> is where the catalogue puts a seamount. The <em>gravity-gradient peak</em> is the point the catalogue marks; we model it from the sonar map, as the catalogue authors' own modelling does. The <em>top centre</em> is the middle of the part of the seamount above 85% of its measured relief. A <em>95% confidence interval</em> is the uncertainty of the typical (median) distance. The spread between seamounts is much wider: half the listed positions sit farther than the typical distance, and about one in ten more than 4 km from the modelled gradient peak.</p>
+  </div>
+  <div class="tldr">
+    <p style="margin-top:0"><strong>What comes from where.</strong></p>
+    <p><strong>From the published work</strong></p>
+    <ul>
+      <li>The catalogue: 19,325 new seamounts added to an earlier list of 24,643, picked from the satellite gravity gradient (<a href="https://doi.org/10.1029/2022EA002331" target="_blank" rel="noopener">Gevorgian et al., 2023</a>; data under CC BY 4.0 at <a href="https://zenodo.org/records/7718512" target="_blank" rel="noopener">Zenodo</a>).</li>
+      <li>The "better than 1 km" sentence (<a href="https://doi.org/10.1029/2021EA002069" target="_blank" rel="noopener">Sandwell et al., 2022</a>) and the catalogue authors' caveat that the maximum of the vertical gravity gradient is "oftentimes not the exact geometric center of the seamount" (<a href="https://doi.org/10.1029/2022EA002331" target="_blank" rel="noopener">Gevorgian et al., 2023</a>; also in <a href="https://topex.ucsd.edu/pub/synbath/samount_morphology_preprint.pdf" target="_blank" rel="noopener">their preprint</a>).</li>
+      <li>The GEBCO seafloor grids and their type identifier grids, which record the source of each cell, including ship sonar (<a href="https://www.gebco.net/data-products/gridded-bathymetry-data" target="_blank" rel="noopener">GEBCO Compilation Group</a>).</li>
+    </ul>
+    <p><strong>Our own checks</strong></p>
+    <ul>
+      <li>An existence count in 909 newly mapped places; two distances for 245 seamounts (the top centre for 221).</li>
+      <li>Three AI critics on the design, a blind re-analysis by a separate AI agent, and two AI referee agents, one briefed in marine geophysics and one in statistics. No human expert has reviewed this yet.</li>
+      <li>A script checks every number on this page against our output files or source notes.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">00</span>One seamount, three points</h2>
+  <p>A seamount adds a little extra pull to Earth's gravity and raises the sea surface above it, by up to a few metres for the largest (<a href="https://www.star.nesdis.noaa.gov/socd/lsa/AltBathy/" target="_blank" rel="noopener">NOAA</a>). Satellites measure that bump, and the catalogue marks each seamount where its vertical gravity gradient peaks. From a sonar map we compute where the real seafloor's gradient peaks, find the top, and measure both distances. Here is the most typical seamount in our sample.</p>
+  <figure class="fig">
+    <img src="/logbook/img/where-the-seamounts-are/fig1-example.png" loading="lazy" alt="Shaded depth map of one seamount, 28 by 28 km, centred on its listed position (a white cross inside a small dotted square, the catalogue's grid cell). A dashed gold outline marks the top. A gold diamond, the top centre, sits 1.9 km to the northwest; a pink star, the modelled gravity-gradient peak, sits 1.5 km to the west. Thin pink lines are contours of the modelled gravity gradient.">
+    <figcaption>Our analysis. Seamount KW-04970 in the southern Indian Ocean (listed height 2,000 m, mapped relief 2,071 m), the one whose two distances sit closest to the sample medians. Its top centre is 1.9 km from the listed spot, its gradient peak 1.5 km, and the two are 1.4 km apart. The top of a typical seamount here is about 5 km across.</figcaption>
+  </figure>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">01</span>Why a kilometre matters</h2>
+  <p>Only 28.7% of the seafloor had been mapped to modern standards by April 2026 (<a href="https://www.gebco.net/news/release-gebco2026-grid" target="_blank" rel="noopener">GEBCO</a>). The 2022 paper introduced SYNBATH, a map that fills the rest with depths predicted from gravity, then adds synthetic seamounts of a standard shape where the catalogue says seamounts stand (<a href="https://doi.org/10.1029/2021EA002069" target="_blank" rel="noopener">Sandwell et al., 2022</a>). If a listed position is 1.5 km off, the synthetic mountain, and the shallow water over its top, sit 1.5 km from the real ones. Surveys use the positions too: a 2025 transit cruise picked its eleven survey targets from this catalogue (<a href="https://doi.org/10.23784/HN133-10" target="_blank" rel="noopener">Frederick, 2026</a>).</p>
+  <p>Ships should not steer by these maps, as their makers (<a href="https://topex.ucsd.edu/marine_grav/explore_grav.html" target="_blank" rel="noopener">Sandwell and Smith, 1997</a>) and <a href="https://www.gebco.net/data-products-gridded-bathymetry-data/gebco2026-grid" target="_blank" rel="noopener">GEBCO</a> say. In 2005 the submarine USS San Francisco struck a seamount missing from the chart its crew was using; other charts marked a hazard nearby (<a href="https://www.spokesman.com/stories/2005/may/08/sub-crew-didnt-view-charts-that-showed-mountain/" target="_blank" rel="noopener">Associated Press</a>).</p>
+  <p>The 1 km sentence states no measure and shows no test, so we use it as context and compare it with the typical (median) distance, the most lenient common reading.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">02</span>Are they there?</h2>
+  <p>Mostly, yes. We call the 20 by 20 km square around a listed position its <em>box</em>. An earlier quick test looked at 909 catalogue entries listed at 1,000 m or taller whose boxes first appear as sonar data in the GEBCO grids between 2020 and 2024. In 23 the new map shows no rise of at least 500 m within 10 km. Real seamounts given catalogue-sized errors fail that test 2.4% of the time, so 23 is about what we would expect if all were real.</p>
+  <div class="grid3">
+    <div class="stat"><div class="big">23 of 909</div><div class="lbl"><span class="src ours">our analysis</span>newly mapped boxes with no rise of 500 m within 10 km (2.5%)</div></div>
+    <div class="stat"><div class="big">2.4%</div><div class="lbl"><span class="src ours">our analysis</span>the same failure rate for real seamounts given catalogue-like errors</div></div>
+    <div class="stat"><div class="big">22 of 336</div><div class="lbl"><span class="src ours">our analysis</span>boxes new in the 2023 or 2024 grid with no 500 m rise above the regional slope (6.5%; a stricter test with no comparison rate)</div></div>
+  </div>
+  <p>This round's stricter rule, sonar first in the 2023 or 2024 grid, gives 336 boxes; the 245 in the distance test are those with at least 1,000 m of mapped relief. A measure that first removes the regional slope finds 22 of the 336 (6.5%) without such a rise (blind re-analysis: 23 of 328). It has no comparison rate, and a seamount smaller than listed can fail it, so each needs a closer look.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">03</span>How far off are the listed positions?</h2>
+  <p>The 245 lie between 69W and 119E (rules in the methods).</p>
+  <figure class="fig">
+    <img src="/logbook/img/where-the-seamounts-are/fig2-distances.png" loading="lazy" alt="Listed positions sit typically 1.5 to 1.7 km from the mapped seamount. Two histograms of distance from the listed position, 0 to 6 km and more. Top, to the modelled gravity-gradient peak, 245 seamounts: most between 0.5 and 2.5 km, typical value 1.5 km marked. Bottom, to the top centre, 221 seamounts: a wider spread, typical value 1.7 km marked. Dashed pink lines at 1 km, the 2022 figure, and dotted lines at 0.7 km, the distance the catalogue's grid alone would give.">
+    <figcaption>Our analysis. Listed positions sit typically 1.5 to 1.7 km from the mapped seamount. Bars: distances as measured on the 1 arc-minute grid, which inflates them a little; solid line: the typical distance after correcting for that. The last bar holds all distances of 6 km or more (17 and 22). The dashed 1 km line is the 2022 figure, shown as context: that sentence gives no measure to test against.</figcaption>
+  </figure>
+  <div class="grid3">
+    <div class="stat"><div class="big">1.5 km</div><div class="lbl"><span class="src mixed">their data, our analysis</span>typical distance to the modelled gravity-gradient peak; 95% confidence interval for this median 1.3 to 1.6 km (245 seamounts)</div></div>
+    <div class="stat"><div class="big">1.7 km</div><div class="lbl"><span class="src mixed">their data, our analysis</span>typical distance to the top centre; 95% confidence interval for this median 1.3 to 2.1 km (221 seamounts)</div></div>
+    <div class="stat"><div class="big">about 12</div><div class="lbl"><span class="src ours">our analysis</span>independent regions the 245 are worth: spread over 35 ten-degree regions, nearby seamounts share errors</div></div>
+  </div>
+  <figure class="fig">
+    <img src="/logbook/img/where-the-seamounts-are/fig3-map.png" loading="lazy" alt="The 245 seamounts we checked, mapped by ship sonar since 2022, Atlantic and Indian Oceans. Map from 69 degrees west to 119 degrees east. 245 teal dots mark the seamounts, clustered in the central North Atlantic near the Azores, the equatorial Atlantic, the southwest Indian Ocean and the South China Sea. Gold boxes mark the 35 ten-degree regions that contain them.">
+    <figcaption>Our analysis. The 245 seamounts we checked, mapped by ship sonar since 2022, in the Atlantic and Indian Oceans (and a corner of the South China Sea); gold squares are the 35 ten-degree regions.</figcaption>
+  </figure>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">04</span>Where is a seamount, anyway?</h2>
+  <p>Two things blur the answer before any error in picking. The catalogue stores each position at the centre of a 1 arc-minute grid cell, so even a perfect pick lands typically 0.7 km from the true point. The grid's rounding and the other errors point in different directions, so together they come to less than their simple sum; the grid alone explains only part of the 1.5 km (methods). And a seamount has no single centre: its gradient peaks over its mass, while its top can sit off to one side. On the 221 seamounts where both can be measured, the top centre and the modelled gradient peak are typically 1.3 km apart, which is why the top-centre distance runs higher, as the catalogue authors warned.</p>
+  <p class="pull">On the sonar map, read at 1 arc-minute, the top of a seamount and the peak of its modelled gravity gradient sit typically 1.3 km apart.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">05</span>How firm is 1.5 km?</h2>
+  <figure class="fig">
+    <img src="/logbook/img/where-the-seamounts-are/fig4-forest.png" loading="lazy" alt="Every full-set choice stays above 1 km; only some smaller groups reach it. Forest plot of the typical distance for both measures across 9 rows, with 95% confidence intervals. Five rows for the full set with the main analysis choices changed: gradient-peak values near 1.4 to 1.5 km, all intervals right of the dashed 1 km line. Four rows for smaller groups: sonar first in the 2024 grid, top centre and gradient peak within 1 km of each other, relief of 2 km or more, and Atlantic only; several of their intervals cross 1 km.">
+    <figcaption>Our analysis: every full-set choice stays above 1 km, and only some smaller groups reach it (the Atlantic-only group does not, at 95%). Changing one analysis choice at a time and taking smaller groups. Bars: 95% confidence intervals for the typical distance (more rows in the methods). In brackets: seamounts scored for the gradient peak and the top centre. The dashed line is the 2022 figure, as context; the smaller, cleaner groups sit near it.</figcaption>
+  </figure>
+  <p>On the full set, the typical distance to the gradient peak stayed between 1.4 and 1.5 km and to the top centre between 1.4 and 1.9 km, with every 95% confidence interval above 1.1 km. Smaller groups sit closer to 1 km: the 47 seamounts whose sonar first appears in the 2024 grid (1.1 km to the top centre, 1.2 km to the gradient peak), the 81 whose top centre and gradient peak lie within 1 km of each other (1.1 and 1.3 km), and those with 2 km of relief or more (1.1 km to the gradient peak). In each of these, at least one 95% interval reaches below 1 km. For the Atlantic alone the top-centre distance is 1.5 km; its 95% interval stays above 1 km, and the stricter 99.5% interval reaches below it. With about 5 to 13 independent regions per group, 1.5 km describes this sample, mostly seamounts 1 to 2 km tall, and should not be stretched to the whole catalogue.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">06</span>How the number shrank under review</h2>
+  <p>The first version measured only the top centre, on 331 seamounts, and gave 1.88 km. Three AI critics reshaped the design: they added the gradient-peak distance, built the uncertainty on wider regions and caught a biased choice of top-centre definition. The revised design gave 1.66 km to the top centre and 1.46 km to the gradient peak; a separate AI agent, working blind from a written specification, got 1.65 and 1.44 km. Two AI referee agents reproduced the numbers and set this page's wording rules (details in the methods).</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">07</span>The Pacific test we did not run, and what comes next</h2>
+  <p>A planned test on unopened data from 120E to 70W was cancelled: that sector has too few freshly mapped seamounts for a fair test (methods), and the slice stays sealed. A better test would read the grids that show where ships have mapped, then fetch full-resolution depth around just those seamounts, so no coarse-grid correction is needed; that needs a change to our tools. A natural next check is to compare with an interpolated peak of the published gradient grid itself, which separates gravity-field error from the catalogue's 1 arc-minute format without a correction.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">08</span>The part where we try to talk you out of it</h2>
+  <div class="honest">
+    <ul>
+      <li style="margin-top:0"><strong>A first look.</strong> We built the method on these same data, and the test on fresh data was cancelled. Nothing here is confirmed.</li>
+      <li><strong>About a dozen regions.</strong> The two largest hold a third of the seamounts, and distances vary between regions more than chance alone would produce.</li>
+      <li><strong>Our gradient peak is a model.</strong> It uses one rock density, 2,800 kg/m3, as the catalogue authors' modelling does; a single density only scales the modelled gradient and cannot move its peak. What can move it is the assumption that the seamount and its surroundings are uniform rock with no sediment, and the model keeps only the first term of the standard Parker expansion; SYNBATH used higher-order terms, which moved the peak by a median of 0.16 km in our geophysics referee's check. Such errors move each modelled peak a little in some direction and, across many seamounts, tend to push the distance up. In SYNBATH's own comparison on three fully mapped seamounts, modelled and satellite-measured gradients differ by a median absolute 4.2 to 4.5 Eotvos units. If real rock and sediment explain most of that mismatch, our method overstates the distance a little, and the low end of our 95% range would drop to about 1.1 km.</li>
+      <li><strong>Part of each box can be predicted depth.</strong> Up to 20% of a box may be gravity-predicted in GEBCO_2024; 112 of the 245 boxes hold some such cells, 4.3% on average. There the grid's gap-filling may carry SYNBATH's synthetic seamounts, placed at catalogue positions, which would pull measured distances down, against our result. The summit or top-centre cell is predicted for 5 of the 245 seamounts and the gradient-peak cell for 8. The 60 km modelling window also reaches beyond the box into predicted depths.</li>
+      <li><strong>The broadest seamounts are left out of the top centre.</strong> 24 of the 245 have tops too wide to centre; their distances are larger, so 1.7 km runs about 0.2 km low.</li>
+      <li><strong>The top-centre figure leans on a correction.</strong> We read depth at 1 arc-minute and subtract about 0.2 km for that. If that correction were too small by about 0.3 km, our 95% range for the top-centre distance would reach down to 1 km. The gradient peak needs almost no correction.</li>
+      <li><strong>Ships picked this sample.</strong> The 245 are the boxes whose sonar data first appear in the 2023 or 2024 grid, some surveyed on purpose. Those dates are when the data reached GEBCO; some surveys are years older.</li>
+      <li><strong>Two oceans, older gravity.</strong> Most catalogue seamounts are in the Pacific, which this look does not cover, and our two largest clusters, near the Azores and in the southwest Indian Ocean, may not represent the rest. The catalogue was picked before gravity from the SWOT satellite, whose first year of data already holds more detail than 30 years of earlier satellite altimetry (<a href="https://doi.org/10.1126/science.ads4472" target="_blank" rel="noopener">Yu et al., 2024</a>).</li>
+      <li><strong>The 1 km sentence states no measure.</strong> It may describe what the gravity data can resolve, which is a different claim from where a catalogue entry sits.</li>
+      <li><strong>Our own rules, dated in our logs.</strong> Each step's rules were written down before it ran, in our logs, with no public registry. AI agents designed the analyses with Roy, wrote and ran the code, served as critics and referees, and drafted this text.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">09</span>What it means, and how to check us</h2>
+  <p>Where sonar now covers them, the catalogue's big seamounts are almost always there, and their listed positions sit typically 1.5 to 1.7 km from the mapped seamount. For anyone placing synthetic seamounts in a gap-filled map, or planning a survey over a predicted one, these data support a typical offset of about 1.5 km (1.7 km to the top centre), with many farther. Whether the 2022 sentence holds is a separate question that these data cannot settle.</p>
+  <p>We found no published distribution of these distances for this catalogue against new multibeam. Earlier work found peak positions for 13 northeast Pacific seamounts in an older satellite-predicted depth map relatively accurate against multibeam, without a distance distribution (<a href="https://doi.org/10.1029/2004GC000833" target="_blank" rel="noopener">Etnoyer, 2005</a>); a 2019 cruise compared ship and satellite depths and gravity over northwest Pacific seamounts (<a href="https://doi.org/10.1029/2020JB020396" target="_blank" rel="noopener">Watts et al., 2020</a>); and a 2026 catalogue study names offsets in catalogue centre locations as one cause of mismatches without measuring them (<a href="https://doi.org/10.5194/essd-2026-860" target="_blank" rel="noopener">Gao et al., 2026</a>).</p>
+  <p>Don't panic. Bring a sonar.</p>
+  <p>We did not contact the catalogue authors before publishing; this page is our invitation. To David Sandwell, Julie Gevorgian, Yao Yu, Seung-Sep Kim and Paul Wessel: thank you for publishing the catalogue and the files that made this possible. If we have something wrong, we will correct it here, and we would value your view.</p>
+  <p>The scripts, outputs and dated rules behind every number here are available on request at <a href="mailto:hello@hiddentide.com">hello@hiddentide.com</a>.</p>
+  <p style="margin-top:1.6rem"><a href="/logbook/calendar-or-clock.html">&#8592; Previous entry: Calendar or clock?</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span class="num">10</span>Methods, for the curious</h2>
+  <p><strong>Units.</strong> Rows of the SIO 2023 file <em>all.xyhrdnc</em> listed at 1,000 m or taller and below the 2,600 m ceiling of the catalogue's height fit, without the 514 withdrawn Kim-Wessel names or the 739 calibration seamounts, between 67.5W and 117.5E. All 43,969 rows of the file sit at the centre of a geographic 1 arc-minute cell (half-minute fractions in both coordinates). The box around the listed position had to be at least 80% direct measurement in GEBCO_2024 (type identifier 11, multibeam, or 17, a combination of direct methods), with at least 80% of those cells indirect in GEBCO_2022 (codes 40 to 46, including chart contours and gravity-guided interpolation between soundings); 77 of the 245 boxes already held some direct cells in 2022, at most 20% of the box. Relief: highest cell within 10 km minus the 20th percentile within 30 km. The earlier existence test used the same box rule with GEBCO_2019 in place of GEBCO_2022.</p>
+  <p><strong>Distances.</strong> Depth is GEBCO_2024 (15 arc-second cells) read at 1 arc-minute, a tooling choice. The catalogue authors re-centred each pick on the highest gradient value within a 5 by 5 cell window of their 1 arc-minute grid (Gevorgian et al., 2023). Top centre: the height-weighted centre of the connected region above 85% of the relief, within 15 km of the highest cell, scored only where that region stays more than 1.5 grid cells (about 2.8 km) inside that 15 km limit. Gravity-gradient peak: the vertical gravity gradient of the depth within 60 km, from the first term of Parker's expansion, density 2,800 kg/m3, observed at the sea surface, with a Gaussian low-pass of 0.5 gain at 16 km wavelength (the filter SIO applied to its gradient grids), climbed uphill from the listed position to the nearest local high point; in 95.5% of seamounts that is also the strongest within 10 km. A 12 or 20 km filter gives 1.3 or 1.6 km to the gradient peak after the grid correction (1.4 or 1.6 km before it), with 95% confidence intervals above 1.2 km.</p>
+  <p><strong>The grid and the rest.</strong> A catalogue cell is 1.85 km from north to south and narrower from east to west away from the equator: about 1.5 km at the latitude of our largest cluster, near the Azores. The 0.7 km floor uses each seamount's own latitude. If the rest of the error were a random scatter independent of the grid, about 1.3 km of it combined with the grid gives the 1.5 km we measure to the gradient peak.</p>
+  <p><strong>Statistic.</strong> The lower median of the distances minus a correction for the 1 arc-minute reading, measured on twin seamounts with known offsets on full-resolution tiles (0.21 km for the top centre, 0.04 km for the gradient peak). Uncertainty: 9,999 resamples of whole 10-degree regions, the correction redrawn each time, widened by a factor of 1.05 after a size check on simulated data. These give confidence intervals for the median; the design used 99.5% intervals, and we report 95%. The effective number of regions is the Kish count.</p>
+  <p><strong>Analysis choices.</strong> On the full set we also tried regions of 6 and 15 degrees in the bootstrap, the tallest catalogue entries kept, and broad flat tops kept for the top centre. Every full-set choice kept both 95% and 99.5% intervals above 1 km. Among the smaller groups, the top centre is scored on 42 of the 47 seamounts with sonar first in the 2024 grid; seamounts with 2 km of relief or more sit at 1.1 km from the gradient peak, against 1.5 km for those of 1 to 2 km, and seamounts with the broadest tops sit farther. Unplotted groups (Indian Ocean only; entries named in the 2011 catalogue) and every 99.5% interval are in our outputs.</p>
+  <p><strong>Review.</strong> The geophysics critic noted that the catalogue positions are gradient peaks, so we added that distance. The statistics critic showed that nearby seamounts share their errors, so the uncertainty rests on 10-degree regions; the first design used 2-degree regions. The red team found that our rule for choosing among top-centre definitions could only ever choose that one, which gives some of the largest distances. The blind re-analysis differed on four alternative top-centre definitions through one ambiguous rule in our specification; with it matched, they came within 0.04 km. The geophysics referee agent re-implemented the gradient model and reproduced every peak exactly, a check of the code; the modelling choices are a separate question. It corrected a draft claim that other centre definitions give about 1.3 km: those definitions looked closer only because they worked on a different set of seamounts, and on the same seamounts three of the four agree with ours to within 20 metres. The statistics referee agent reproduced our output with zero differences and asked for one decimal, 95% intervals, the effective number of regions and the smaller groups beside the headline.</p>
+  <figure class="fig">
+    <img src="/logbook/img/where-the-seamounts-are/fig5-history.png" loading="lazy" alt="Five estimates with their bounds. First design, top centre: 1.88 km. Revised design: top centre 1.66 km, gradient peak 1.46 km. Blind re-analysis: top centre 1.65 km, gradient peak 1.44 km. All bounds sit to the right of the 1 km line.">
+    <figcaption>Our analysis, with the 99.5% intervals each design computed. The first design used a larger sample (331), 2-degree regions that made its interval too narrow and no gradient-peak distance, so its drop mixes sample and method; the blind re-analysis kept 228 and 250 seamounts.</figcaption>
+  </figure>
+  <p><strong>The cancelled Pacific test.</strong> Even if the true answer there were 1.5 km, the planned test would have caught it only 73% to 78% of the time, below our bar of 80%, and in 53% to 55% of cases it would have run out of usable seamounts before giving any answer. Testing the gradient peak alone would have had about 95% power, but picking it after seeing the weaker measure would have meant choosing the design by its result.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <p class="cite">Sources: Sandwell DT, Goff JA, Gevorgian J, et al. (2022), "Improved bathymetric prediction using geological information: SYNBATH", <em>Earth and Space Science</em> 9: e2021EA002069, <a href="https://doi.org/10.1029/2021EA002069" target="_blank" rel="noopener">doi:10.1029/2021EA002069</a>. Gevorgian J, Sandwell DT, Yu Y, Kim S-S, Wessel P (2023), "Global distribution and morphology of small seamounts", <em>Earth and Space Science</em> 10: e2022EA002331, <a href="https://doi.org/10.1029/2022EA002331" target="_blank" rel="noopener">doi:10.1029/2022EA002331</a>; catalogue (CC BY 4.0): <a href="https://zenodo.org/records/7718512" target="_blank" rel="noopener">Zenodo 7718512</a>; <a href="https://topex.ucsd.edu/pub/synbath/samount_morphology_preprint.pdf" target="_blank" rel="noopener">preprint</a>. Kim S-S, Wessel P (2011), <em>Geophysical Journal International</em> 186: 615-631, <a href="https://doi.org/10.1111/j.1365-246X.2011.05076.x" target="_blank" rel="noopener">doi:10.1111/j.1365-246X.2011.05076.x</a>. Watts AB, Tozer B, Harper H, Boston BB, Shillington DJ, Dunn RA (2020), "Evaluation of shipboard and satellite-derived bathymetry and gravity data over seamounts in the northwest Pacific Ocean", <em>Journal of Geophysical Research: Solid Earth</em> 125: e2020JB020396, <a href="https://doi.org/10.1029/2020JB020396" target="_blank" rel="noopener">doi:10.1029/2020JB020396</a>. Etnoyer PJ (2005), "Seamount resolution in satellite-derived bathymetry", <em>Geochemistry, Geophysics, Geosystems</em> 6, <a href="https://doi.org/10.1029/2004GC000833" target="_blank" rel="noopener">doi:10.1029/2004GC000833</a>. Gao Y, Guo J, Ya S, Yu D, Liu X, Hwang C (2026), "SDUST2026SM: a global seamount catalog based on vertical gradient of gravity anomaly and bathymetric data", <em>Earth System Science Data Discussions</em>, <a href="https://doi.org/10.5194/essd-2026-860" target="_blank" rel="noopener">doi:10.5194/essd-2026-860</a> (under review). Yu Y, Sandwell DT, Dibarboure G (2024), "Abyssal marine tectonics from the SWOT mission", <em>Science</em> 386: 1251-1256, <a href="https://doi.org/10.1126/science.ads4472" target="_blank" rel="noopener">doi:10.1126/science.ads4472</a>. Frederick J (2026), "Validation of altimetry-derived seamount morphology using a multibeam echo sounder in the Atlantic Ocean", <em>Hydrographische Nachrichten</em> 133, <a href="https://doi.org/10.23784/HN133-10" target="_blank" rel="noopener">doi:10.23784/HN133-10</a>. GEBCO Compilation Group, GEBCO_2019, GEBCO_2022 and GEBCO_2024 grids and type identifier grids (public domain), <a href="https://www.gebco.net/data-products/gridded-bathymetry-data" target="_blank" rel="noopener">gebco.net</a>; mapped share: <a href="https://www.gebco.net/news/release-gebco2026-grid" target="_blank" rel="noopener">GEBCO_2026 release</a>. NOAA STAR, <a href="https://www.star.nesdis.noaa.gov/socd/lsa/AltBathy/" target="_blank" rel="noopener">bathymetry from altimetry</a>. Sandwell DT, Smith WHF (1997), web page on satellite gravity and predicted depth, <a href="https://topex.ucsd.edu/marine_grav/explore_grav.html" target="_blank" rel="noopener">topex.ucsd.edu</a>. USS San Francisco: Associated Press via the <a href="https://www.spokesman.com/stories/2005/may/08/sub-crew-didnt-view-charts-that-showed-mountain/" target="_blank" rel="noopener">Spokesman-Review, 8 May 2005</a>. Analyses: Hidden Tide, November 2026.</p>
+  <p style="margin-top:1.4rem;opacity:.6">The Hitchhiker's Guide to the Ocean's Hidden Data &#183; the logbook. &#183; Hidden Tide &#183; hiddentide.com</p>
+  <p style="margin-top:.5rem;opacity:.55">Behind Hidden Tide: Roy Bernheim. Questions or corrections: <a href="mailto:hello@hiddentide.com" style="color:inherit;border-bottom:1px solid rgba(255,255,255,.3)">hello@hiddentide.com</a></p>
+</div></footer>
+
+</body>
+</html>
