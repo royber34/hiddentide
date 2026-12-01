@@ -116,15 +116,23 @@
   <a class="back" href="/index.html">&#8592; back to the Guide</a>
   <div class="eyebrow">Logbook &#183; entry 06 &#183; a famous result, checked again</div>
   <h1>Calendar or clock?</h1>
-  <p class="lede">In entry 04 we found that a famous sperm whale result rests mostly on one ground and four voyages. This time we asked a sharper question. Did strike rates fall on each region's own clock, as whales learned, or across the whole North Pacific at once, year by year? The published analysis gives the same answer in both cases. A comparison within the same years leans towards the calendar. <span class="rating">Guide rating: real drop, cause open, timing leans to the calendar</span></p>
+  <div class="tldr">
+    <p style="margin-top:0"><strong>Key points</strong></p>
+    <ul style="margin-bottom:0">
+      <li><strong>What this is about.</strong> The 2021 paper checked in entry 04 reported that whalers struck sighted sperm whales about 58% less often within a few years of reaching each North Pacific region, possibly because whales learned. We asked whether the fall followed each region's own clock, as learning predicts, or the calendar across the whole North Pacific.</li>
+      <li><strong>What we found.</strong> In the 2021 data, a region's first years and the early 1820s are almost the same days (148 of 190), and the published analysis does not allow for the calendar year. On simulated data with no learning at all, it still reported a drop of 29% or more (half the published size) in 97.0% of runs. Compared within the same five-year periods, the drop falls from 53% to 2.1% (95% interval -27.5% to 35.8%); simulated learning gives a value that low in only 14 of 1,000 runs.</li>
+      <li><strong>Why it matters.</strong> The drop is real, and its timing fits a decline across the whole North Pacific better than whales learning region by region. A fair test of the learning idea needs several regions first whaled in different years, which the open logbooks do not yet hold.</li>
+      <li><strong>How sure we are.</strong> The no-learning simulation matches partly by design, in 1820-1824 the key comparison rests on only 35 days from grounds already whaled for a few years, and a smaller local effect remains possible. Everything re-runs from public files, and all 43 automated checks on our numbers pass.</li>
+    </ul>
+  </div>
   <p class="byline">By Roy Bernheim, working with AI agents. The approach, the judgment, and any mistakes are his.</p>
   <p class="byline" style="margin-top:.3rem">Hidden Tide &#183; the logbook, archive edition &#183; 2026</p>
+  <p class="byline" style="margin-top:.3rem">Updated 1 December 2026: key points at the top, in plain language.</p>
 </div></header>
 
 <section><div class="wrap">
   <div class="tldr">
-    <p style="margin-top:0"><strong>The one-paragraph version.</strong> Whitehead, Smith and Rendell (2021, <em>Biology Letters</em>) report that American whalers struck sighted sperm whales about 58% less often within a few years of whaling reaching a North Pacific region, and ask whether the whales learned. In their data, a region's first years and the early 1820s are almost the same days: <strong>148 of the 190</strong> early-exposure sighting-days fall in 1822-1823. Their analysis has no term for the calendar year, so it cannot tell those two apart: in simulated data with no learning at all, built from the real yearly strike rates, it reported a drop of 29% or more in <strong>97.0%</strong> of runs (a test that matches partly by design). The sharper check compares early and later days within the same five-year periods. There the drop falls from 53% to <strong>2.1%</strong> (95% interval -27.5% to 35.8%). If whales had learned as the paper suggests, a value that low would turn up in only <strong>14 of 1,000</strong> simulated runs, about 1 time in 70. So the drop is real, and its timing fits a decline across the whole North Pacific better than one tied to each region's first whaling. A smaller local effect remains possible.</p>
-    <p style="margin-bottom:0"><strong>Three terms.</strong> A <em>sighting-day</em> is a day a ship's log records sperm whales seen; a <em>strike</em> is a whale harpooned. A <em>region</em> is the 1,000 km around each sighting, and <em>early exposure</em> means the first three years after sperm whales were first logged in that region.</p>
+    <p style="margin:0"><strong>Three terms.</strong> A <em>sighting-day</em> is a day a ship's log records sperm whales seen; a <em>strike</em> is a whale harpooned. A <em>region</em> is the 1,000 km around each sighting, and <em>early exposure</em> means the first three years after sperm whales were first logged in that region.</p>
   </div>
   <div class="tldr">
     <p style="margin-top:0"><strong>What comes from where.</strong></p>
@@ -155,7 +163,7 @@
   <p>Picture two worlds. In the first, whales in each region learn after whalers arrive there, so every region starts high, whenever it opened. In the second, strike rates fall across the whole North Pacific over the calendar years, for any reason, so regions opened later start low.</p>
   <figure class="fig">
     <img src="/logbook/img/calendar-or-clock/fig1-two-worlds.png" loading="lazy" alt="Schematic, two panels. Left, learning on each region's own clock: three curves for regions opened in 1822, 1835 and 1845 each start high and fall over a few years. Right, one decline across the whole ocean: the 1822 region starts high and falls, while regions opened in 1835 and 1845 start at the low level.">
-    <figcaption>Illustration, not data. The two worlds differ only for regions opened in different years; pooled on each region's clock, both give a drop.</figcaption>
+    <figcaption>Illustration with made-up numbers. The two worlds differ only for regions opened in different years; pooled on each region's clock, both give a drop.</figcaption>
   </figure>
   <p>The two worlds make different predictions only where regions opened in different years. In the 2021 data, they mostly did not.</p>
   <figure class="fig">
@@ -237,7 +245,7 @@
       <li><strong>The key comparison is small.</strong> In 1820-1824 the 149 early days face only 35 later days, on grounds first sighted two or three years earlier and perhaps visited by the same whales. Learning that spread across neighbouring grounds within a few years would also produce this match.</li>
       <li><strong>One period length.</strong> We fixed five-year periods in advance and did not test other lengths.</li>
       <li><strong>One clock only.</strong> Our simulations used the paper's 1,000 km regions. The authors report the same ranking of their models with 500 km and 2,000 km regions and with the whalers' named grounds.</li>
-      <li><strong>Rules in our logs, not a public registry.</strong> Each check's rules were dated in our project logs before it ran. AI agents designed the analyses with Roy, wrote and ran the code, and drafted this text.</li>
+      <li><strong>Rules dated in our own logs.</strong> Each check's rules were dated in our project logs before it ran, a weaker record than a public registry. AI agents designed the analyses with Roy, wrote and ran the code, and drafted this text.</li>
     </ul>
   </div>
 </div></section>

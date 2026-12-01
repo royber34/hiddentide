@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>We Pulled the Bytes: an AI-Native Ocean Discovery Method, Validated on Free Data - Hidden Tide</title>
+<title>We Pulled the Bytes: Testing an AI Ocean Discovery Method on Free Data - Hidden Tide</title>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta name="description" content="One person and an AI took a cross-modal ocean-discovery method from a plan to a working, self-validated instrument - using only free data, no accounts. Here is exactly how far it goes, and where it honestly stops.">
+<meta name="description" content="One person and an AI took a cross-modal ocean-discovery method from a plan to a working instrument using only free data and no accounts, and a stricter check showed how small its signal is.">
 <meta name="keywords" content="AI ocean discovery, cross-modal discovery, hypothesis-free discovery, free ocean data, open ocean data, upwelling chlorophyll, Argo, satellite oceanography, self-supervised, Hidden Tide, Category Zero">
 <meta name="author" content="Hidden Tide">
 <meta name="theme-color" content="#030f1c">
-<meta property="og:title" content="We Pulled the Bytes: an AI-Native Ocean Discovery Method, Validated on Free Data">
-<meta property="og:description" content="The Guide said not one byte had been pulled. This is the sequel. We pulled them, and re-derived a known coupling the model was never told about, on data it had never seen.">
+<meta property="og:title" content="We Pulled the Bytes: Testing an AI Ocean Discovery Method on Free Data">
+<meta property="og:description" content="Our first test of the method: a model rebuilt a known plankton signal off California on years it never saw, and a stricter check showed it added little over assuming tomorrow looks like today.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://hiddentide.com/logbook/we-pulled-the-bytes.html">
 <meta property="og:site_name" content="Hidden Tide">
@@ -22,7 +22,7 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "We Pulled the Bytes: an AI-Native Ocean Discovery Method, Validated on Free Data",
+  "headline": "We Pulled the Bytes: Testing an AI Ocean Discovery Method on Free Data",
   "description": "One person and an AI took a cross-modal ocean-discovery method from a plan to a working, self-validated instrument using only free data. Here is exactly how far it goes.",
   "author": {"@type": "Person", "name": "Roy Bernheim"},
   "publisher": {"@type": "Organization", "name": "Hidden Tide"},
@@ -109,28 +109,31 @@
   <a class="back" href="/index.html">&#8592; back to the Guide</a>
   <div class="eyebrow">Logbook &#183; entry 01 &#183; a dispatch from the field</div>
   <h1>We pulled the bytes</h1>
-  <p class="lede">The manual ended on a confession: not one byte of ocean data had been pulled, and we said so, loudly. This is the sequel. One person and an AI took the whole method from a plan to a working, self-checking instrument - on free data, with no accounts - and made the ocean confess a coupling the model was never told to look for, on years it had never seen. Here is exactly how far it goes, and exactly where it stops. <span class="rating">Guide rating: annoyingly real</span></p>
+  <div class="tldr">
+    <p style="margin-top:0"><strong>Key points</strong></p>
+    <ul style="margin-bottom:0">
+      <li><strong>What this is about.</strong> Before using an AI method to hunt for new links between ocean measurements, we tested whether it could find a known link by itself. Off California, winds bring cold, nutrient-rich water to the surface, and plankton, seen from space as chlorophyll, blooms a few days later.</li>
+      <li><strong>What we found.</strong> Every dataset came from open servers with no account, where the project's plan had assumed roughly six accounts. On 2021-22, years the model never saw, it rebuilt the chlorophyll signal from the other signals with a modest skill score (R&sup2; = 0.14, where 1 would be a perfect match), in the right direction and with a lag of two to six days. Most of that skill came from sea temperature, with little from wind. It ignored a fake signal we planted, though that decoy turned out to be easy to ignore.</li>
+      <li><strong>What a stricter check showed.</strong> In November 2026 we found that chlorophyll's own persistence, simply assuming tomorrow looks like today, beats that score by itself. On untouched 2024 data, sea temperature added only about 0.007 to the score over persistence, below the 0.02 we had set in advance as worth claiming. A wider search for new links found none, and its cut-off was too blunt to catch even the textbook wind-to-chlorophyll link.</li>
+      <li><strong>Why it matters.</strong> An automated discovery tool can pass tests on unseen years, ignore a planted decoy and get the physics right, and still add very little over assuming tomorrow looks like today. Anyone testing such a tool should compare it with persistence and with planted signals of known size before trusting what it finds.</li>
+    </ul>
+  </div>
   <p class="byline">By Roy Bernheim, working with AI agents. The approach, the judgment, and any mistakes are his.</p>
   <p class="byline" style="margin-top:.3rem">Hidden Tide &#183; the logbook, field edition &#183; 2026</p>
+  <p class="byline" style="margin-top:.3rem">Updated 1 December 2026: key points at the top, in plain language, and the opening now leads with the stricter 2024 check.</p>
 </div></header>
 
 <section><div class="wrap">
-  <div class="tldr">
-    <p style="margin-top:0"><strong>The one-paragraph version.</strong> Category Zero is the bet that you can stop guessing, fuse every signal you can find, and let the joint structure nominate the questions. The obvious risk is that a tireless machine will "find" a thousand couplings that are all noise. So before hunting for anything new, we did the unglamorous thing: we pointed the method at a <em>known</em> coupling and asked whether it could re-derive it without being told. It could. On held-out years, a model that was never shown the relationship reconstructed a coastal chlorophyll bloom from the other signals, got the physics the right way round, and flatly refused to reconstruct a channel of pure noise we planted to catch it cheating. That is a working microscope. It is not yet a discovery - and knowing the difference is the entire point.</p>
-  </div>
-</div></section>
-
-<section><div class="wrap">
   <h2><span class="num">00</span>The confession, and why it mattered</h2>
-  <p>If you have read <a href="/method.html">the manual</a>, you know the one rule that keeps this whole enterprise from being elaborate nonsense: <em>the discovery is never the correlation; it is the correlation that survives.</em> Discover on one slice, freeze it, confirm on a slice you never touched, then hand it to something whose only job is to kill it.</p>
-  <p>You also know the manual ended honestly: every dataset had been confirmed to exist and be free, but <strong>not one byte had actually been pulled.</strong> A map is not a meal. So the real test was never "is the idea clever." It was: can a person without a lab, a grant, or a credential - working with an AI as a genuine partner - take this from a beautiful diagram to a thing that runs, and survive contact with real data?</p>
+  <p>If you have read <a href="/method.html">the manual</a>, you know the one rule that keeps this whole enterprise from being elaborate nonsense: <em>a discovery is a correlation that survives.</em> Discover on one slice, freeze it, confirm on a slice you never touched, then hand it to something whose only job is to kill it.</p>
+  <p>You also know the manual ended honestly: every dataset had been confirmed to exist and be free, but <strong>not one byte had actually been pulled.</strong> So the real test was whether a person without a lab, a grant, or a credential - working with an AI as a genuine partner - could take this from a beautiful diagram to a thing that runs, and survive contact with real data.</p>
   <p class="pull">We stopped admiring the map and went to sea.</p>
 </div></section>
 
 <section><div class="wrap">
   <h2><span class="num">01</span>First, prove you can even get the data</h2>
   <p>Everything downstream rests on one boring assumption: that a solo builder can actually <em>pull and open</em> this data without an institution's keys. So the first milestone was deliberately tiny - grab two real datasets and draw one honest chart. Autonomous ocean floats (Argo) and every hurricane track on Earth (IBTrACS), on disk in minutes, no login.</p>
-  <p>That un-dramatic step buried a real surprise. The project's own to-do list had assumed roughly six accounts would be needed - NASA, Copernicus, and friends. <strong>We ended up needing zero.</strong> Sea-surface temperature, ocean-colour chlorophyll, satellite wind stress, float profiles, storm tracks - all of it came out of open ERDDAP servers with a plain URL. For a solo builder that is not a footnote; registration friction is precisely where projects like this quietly die.</p>
+  <p>That un-dramatic step buried a real surprise. The project's own to-do list had assumed roughly six accounts would be needed - NASA, Copernicus, and friends. <strong>We ended up needing zero.</strong> Sea-surface temperature, ocean-colour chlorophyll, satellite wind stress, float profiles, storm tracks - all of it came out of open ERDDAP servers with a plain URL. For a solo builder that matters, because registration friction is precisely where projects like this quietly die.</p>
 </div></section>
 
 <section><div class="wrap">
@@ -147,14 +150,14 @@
 <section><div class="wrap">
   <h2><span class="num">03</span>The real test: make it re-derive a law nobody handed it</h2>
   <p>Off the coast of California, cold nutrient-rich water rises to the surface when the wind blows the right way, and a few days later the sea turns green with phytoplankton. Upwelling drives a bloom. It is one of the most documented couplings in coastal oceanography - which is exactly why it makes a perfect exam question. If the method is a real microscope, it should re-derive this <em>without being told it exists.</em></p>
-  <p>So we built a stack: seven years of daily maps, four signals laid on the same grid - temperature, wind stress, chlorophyll, and one channel of <em>deliberately fake</em> data: noise with any real structure scrambled out (scrambled in space, smooth in time, which made it an easier decoy than we thought; see the correction below). We stripped the seasonal cycle from everything, because otherwise "they both peak in summer" would fake a relationship out of thin air. Then we trained a model to rebuild each signal from the <em>others</em> - chlorophyll never singled out, just one of four. And we split it in time: learn on 2016&ndash;2020, freeze, and grade on 2021&ndash;22, <em>years the model had never seen.</em></p>
+  <p>So we built a stack: seven years of daily maps, four signals laid on the same grid - temperature, wind stress, chlorophyll, and one channel of <em>deliberately fake</em> data: noise with any real structure scrambled out (scrambled in space, smooth in time, which made it an easier decoy than we thought; see the correction below). We stripped the seasonal cycle from everything, because otherwise "they both peak in summer" would fake a relationship out of thin air. Then we trained a model to rebuild each signal from the <em>others</em> - chlorophyll treated the same as the other three. And we split it in time: learn on 2016&ndash;2020, freeze, and grade on 2021&ndash;22, <em>years the model had never seen.</em></p>
   <p>Three questions, all written down in advance:</p>
   <div class="grid3">
     <div class="stat"><div class="big">R&sup2; = 0.14</div><div class="lbl"><strong>Sensitivity.</strong> It reconstructed the bloom on unseen years, from the other signals alone.</div></div>
     <div class="stat"><div class="big">&asymp; 0</div><div class="lbl"><strong>Specificity.</strong> The planted noise channel: reconstruction skill R&sup2; = &minus;0.01, and 0.00 weight inside the bloom model. It ignored the decoy, though the decoy was an easy one.</div></div>
     <div class="stat"><div class="big">correct sign</div><div class="lbl"><strong>Direction.</strong> As the wind turned upwelling-favourable, predicted chlorophyll rose, at a two-to-six-day lag: the right physics, never encoded. (A lagged-anomaly check, separate from what the model leans on to reconstruct.)</div></div>
   </div>
-  <p>And a fourth thing we did not ask for but got anyway: the model's skill <em>hugged the coast</em> - bright right where upwelling lives, dark out in the open ocean. It didn't just find a number; it found the right place.</p>
+  <p>And a fourth thing we did not ask for but got anyway: the model's skill <em>hugged the coast</em> - bright right where upwelling lives, dark out in the open ocean. The skill sat in the right place.</p>
   <p class="pull">Nobody told it that upwelling feeds blooms. It read that off the joint structure, and it left our planted noise alone.</p>
 </div></section>
 
@@ -163,9 +166,9 @@
   <p>Honesty is the only currency the Guide actually respects, so here is the bill in full.</p>
   <div class="honest">
     <ul>
-      <li style="margin-top:0"><strong>The coupling ran mostly through temperature, not wind.</strong> Sea-surface temperature is a strong stand-in for upwelling; the satellite wind is sparse and blind right at the coast, so it contributed little. Read strictly, we validated <em>upwelling-state &harr; chlorophyll</em> more than a <em>direct</em> wind-to-bloom link. Still a genuine cross-modal coupling - two independent instruments, deseasonalised, held out.</li>
-      <li><strong>An R&sup2; of 0.14 is modest, not a fireworks display.</strong> Chlorophyll is noisy and half-hidden by cloud. But a real, positive, correctly-signed, correctly-lagged, coast-hugging signal read off <em>other sensors</em> on <em>unseen years</em> is a microscope resolving a known object. It is not a headline, and we will not dress it as one.</li>
-      <li><strong>This is a validation, not a discovery.</strong> We re-found something science already knows. Its only claim is that the instrument works - and that it can be caught when it is wrong. Which, as the manual says, is the most you can honestly ask of a discovery engine, silicon or otherwise.</li>
+      <li style="margin-top:0"><strong>The coupling ran mostly through temperature, with little from wind.</strong> Sea-surface temperature is a strong stand-in for upwelling; the satellite wind is sparse and blind right at the coast, so it contributed little. Read strictly, we validated <em>upwelling-state &harr; chlorophyll</em> more than a <em>direct</em> wind-to-bloom link. Still a genuine cross-modal coupling - two independent instruments, deseasonalised, held out.</li>
+      <li><strong>An R&sup2; of 0.14 is modest.</strong> Chlorophyll is noisy and half-hidden by cloud. But a real, positive, correctly-signed, correctly-lagged, coast-hugging signal read off <em>other sensors</em> on <em>unseen years</em> is a microscope resolving a known object, and nothing more.</li>
+      <li><strong>This is a validation.</strong> We re-found something science already knows. Its only claim is that the instrument works - and that it can be caught when it is wrong. Which, as the manual says, is the most you can honestly ask of a discovery engine, silicon or otherwise.</li>
     </ul>
   </div>
   <div class="rule">
@@ -186,21 +189,21 @@
 
 <section><div class="wrap">
   <h2><span class="num">06</span>Where the tide is going</h2>
-  <p>So: a person without credentials, working with an AI, on free data, in a handful of focused sessions, built a cross-modal discovery method and <em>validated it end to end</em> - first byte to working instrument, with a real out-of-sample result and a passing cheat-detector. That is a genuine capability. It is also, honestly, still short of a discovery.</p>
-  <p>The next move is the one the whole Guide has been circling: point the validated instrument at a <em>wider</em> net of signals and go looking for a coupling that <em>isn't</em> in the textbooks - under the same brutal rule. Discover, freeze, confirm on untouched data, then hand it to the assassin. The most likely outcome, we will tell you now, is that it mostly re-finds things already known. That is not failure. That is a microscope earning trust before we believe what it shows us next.</p>
-  <p class="pull">The microscope works. We haven't yet found something new under it - and we have built the discipline to tell the difference when we look.</p>
+  <p>So: a person without credentials, working with an AI, on free data, in a handful of focused sessions, built a cross-modal discovery method and <em>tested it end to end</em>, first byte to working instrument, on years the model never saw and with a planted decoy. That is a genuine capability, and the stricter 2024 check shows how small its signal is.</p>
+  <p>The next move is the one the whole Guide has been circling: point the validated instrument at a <em>wider</em> net of signals and go looking for a coupling that <em>isn't</em> in the textbooks - under the same brutal rule. Discover, freeze, confirm on untouched data, then hand it to the assassin. The most likely outcome, we will tell you now, is that it mostly re-finds things already known. A microscope earns trust that way, before we believe what it shows us next.</p>
+  <p class="pull">The microscope runs, its signal is small, and we have built the discipline to tell the difference when we look.</p>
 </div></section>
 
 <section><div class="wrap">
   <div class="eyebrow" style="color:var(--biolum)">Update &#183; August 2026 &#183; we took the next move</div>
-  <h2><span class="num">07</span>We ran the hunt. The ocean kept its secrets, and that is the good news.</h2>
-  <p>We said the next move was to widen the net and go looking for a coupling that <em>isn't</em> in the textbooks. So we did. We added more channels to the California Current stack, including sea-surface salinity, a genuinely independent sense of the sea, and turned the instrument loose to score every possible cross-modal pair on held-out years, with a fixed skill cut-off deciding what counts as real (too blunt, as it turned out; see below). <span class="rating">Guide rating: reassuringly boring</span></p>
+  <h2><span class="num">07</span>We ran the hunt: nothing new, from a scan too blunt to be sure</h2>
+  <p>We said the next move was to widen the net and go looking for a coupling that <em>isn't</em> in the textbooks. So we did. We added more channels to the California Current stack, including sea-surface salinity, a genuinely independent sense of the sea, and turned the instrument loose to score every possible cross-modal pair on held-out years, with a fixed skill cut-off deciding what counts as real (too blunt, as it turned out; see below). <span class="rating">Guide rating: quiet, and partly deaf</span></p>
   <div class="grid3">
     <div class="stat"><div class="big">0</div><div class="lbl">undocumented couplings survived the search. Everything that cleared the cut-off was either the known upwelling link or a trivial identity, like wind measured against itself.</div></div>
     <div class="stat"><div class="big">sst&#8594;chl</div><div class="lbl">the one real coupling it re-found, and exactly the one it should: the upwelling signature from the exam question, back again.</div></div>
     <div class="stat"><div class="big">silent</div><div class="lbl">salinity, our best shot at a novel pair, was too clouded by coastal noise to carry a signal; its every coupling sank below the floor.</div></div>
   </div>
-  <p>This is not the anticlimax it looks like. Point a tireless machine at a wide-open search and the classic failure is a thousand thrilling couplings that are all noise. Ours returned the knowns, the trivialities, and nothing false. That reads as reassuring, and half of it is: nothing false got through. Our November audit found the other half. The cut-off was blunt enough to miss the textbook wind-to-chlorophyll link too, so the scan was quiet partly because it was deaf. The next search measures its own hearing first, with planted signals of known size. <em>The dog that didn't bark is the whole point.</em></p>
+  <p>Point a tireless machine at a wide-open search and the classic failure is a thousand thrilling couplings that are all noise. Ours returned the knowns, the trivialities, and nothing false. That reads as reassuring, and half of it is: nothing false got through. Our November audit found the other half. The cut-off was blunt enough to miss the textbook wind-to-chlorophyll link too, so the scan was quiet partly because it was deaf. The next search measures its own hearing first, with planted signals of known size.</p>
   <p>It helps that we aimed at one of the most-studied seas on the planet, with instruments that have been read against each other for decades. There was little undocumented ground left to find. The real hunt for something new lives where nobody has thought to look: the ocean's overheard data, the fishing fleets lighting up the dark, the ship-tracks, the hum of the seafloor, or simply a lonelier sea. That is the next expedition, and it will need a bigger boat.</p>
   <p class="pull">We built a microscope, looked through it, and reported a blank slide. In November we found the focus was off: the scan was too blunt to see even a textbook link. So the next version tests its lens on planted signals of known size first, and then the next blank slide, or the next bright one, can be believed.</p>
   <p>Don't panic. Bring a held-out set.</p>

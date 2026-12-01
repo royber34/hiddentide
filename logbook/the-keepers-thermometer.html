@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Keeper's Thermometer: reading a 141-year-old lighthouse log with AI - Hidden Tide</title>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta name="description" content="We took idea #1 off the wall. An AI read an un-transcribed 1884-85 lighthouse keeper's logbook and recovered a daily temperature record about a decade older than the town's digitized official record, and independent physics confirms it read right.">
+<meta name="description" content="We took idea #1 off the wall. An AI read an un-transcribed 1884-85 lighthouse keeper's logbook and recovered a daily temperature record about a decade older than the town's digitized official record, and its day-to-day ups and downs match an independent reconstruction of past weather at r = 0.78.">
 <meta name="keywords" content="AI handwriting recognition, lighthouse logbook, data rescue, historical weather, 20th Century Reanalysis, South Haven lighthouse, James Donahue keeper journals, Yaquina Head, dead archives, climate data, Hidden Tide">
 <meta name="author" content="Hidden Tide">
 <meta name="theme-color" content="#030f1c">
 <meta property="og:title" content="The Keeper's Thermometer: reading a 141-year-old lighthouse log with AI">
-<meta property="og:description" content="An AI read an un-transcribed 1884-85 lighthouse keeper's logbook cold. The recovered daily temperatures run about a decade before the town's digitized official record begins, and match an independent reanalysis at r=0.90.">
+<meta property="og:description" content="An AI read an un-transcribed 1884-85 lighthouse keeper's logbook cold. The recovered daily temperatures run about a decade before the town's digitized official record begins, and their day-to-day ups and downs match an independent reanalysis at r=0.78.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://hiddentide.com/logbook/the-keepers-thermometer.html">
 <meta property="og:site_name" content="Hidden Tide">
@@ -38,7 +38,7 @@
   "@type": "FAQPage",
   "mainEntity": [
     {"@type":"Question","name":"Is this a new climate record?","acceptedAnswer":{"@type":"Answer","text":"In the digitized record, yes. The keeper's logs are South Haven's longest known pre-1895 daily temperature series (297 days over the winters of 1884-85 and 1885-86) and its only known pre-1895 winter series. The town's digitized official daily record begins in September 1895, and the nearest digitized regional station (Benton Harbor) in 1893. Earlier official sheets do exist on paper: South Haven for April to June 1872 and June 1889, and Benton Harbor for parts of 1887 to 1889. NOAA holds them as images in its FORTS inventory, and nobody has read them yet. Checked against GHCN-Daily, GHCN-Monthly, HOMR, the 20th Century Reanalysis and the FORTS image inventory on 11 November 2026."}},
-    {"@type":"Question","name":"How do you know the AI read the handwriting correctly?","acceptedAnswer":{"@type":"Answer","text":"No human transcription existed for this book, so an independent reanalysis is the judge. The reconstructed daily temperatures track NOAA-CIRES 20th Century Reanalysis at r=0.90 raw and r=0.78 for day-to-day weather with the seasonal cycle removed. That reanalysis assimilates only surface pressure, never temperature, so the agreement cannot be circular."}},
+    {"@type":"Question","name":"How do you know the AI read the handwriting correctly?","acceptedAnswer":{"@type":"Answer","text":"No human transcription existed for this book, so an independent reanalysis is the judge. The reconstructed daily temperatures track NOAA-CIRES 20th Century Reanalysis at r=0.78 for day-to-day weather with the seasonal cycle removed (r=0.90 including the seasons). That reanalysis assimilates only surface pressure, never temperature, so the agreement cannot be circular."}},
     {"@type":"Question","name":"Was this logbook used for science before?","acceptedAnswer":{"@type":"Answer","text":"No. The digitized keeper journals are page images only, never transcribed, with zero scientific citations. One different companion volume, a passing-vessels register, was turned into a dataset once, but not these temperature journals."}}
   ]
 }
@@ -111,22 +111,24 @@
   <a class="back" href="/index.html">&#8592; back to the Guide</a>
   <div class="eyebrow">Logbook &#183; entry 02 &#183; a dispatch from the archive</div>
   <h1>The keeper's thermometer</h1>
-  <p class="lede">Idea number one on our wall says the longest weather diary in history is sitting in un-OCR'd handwriting, kept by lighthouse keepers who wrote down the sky every few hours from the same rock for decades. So we took it off the wall. An AI read a keeper's log that no human had ever transcribed, and the temperatures it pulled off the page run about a decade before the town's digitized official record begins. Independent physics says it read right. <span class="rating">Guide rating: the dead kept good records</span></p>
+  <div class="tldr">
+    <p style="margin-top:0"><strong>Key points</strong></p>
+    <ul style="margin-bottom:0">
+      <li><strong>What this is about.</strong> Lighthouse keepers wrote down the weather by hand for decades, and almost none of it has been typed into a computer. We tested whether AI can read it well enough to use as climate data.</li>
+      <li><strong>What we found.</strong> On an 1892 page from Yaquina Head, Oregon, that volunteers had transcribed, the AI's reading of the keeper's wind and sea matched the volunteers' transcription on 14 of 14 days. Four AI readers then took a South Haven, Lake Michigan logbook nobody had transcribed and recovered 122 days of daily temperature, December 1884 to April 1885. With the seasons removed, the day-to-day rises and falls match an independent reconstruction of past weather at a correlation of 0.78 (1 would be a perfect match), so the readers caught the cold snaps and thaws.</li>
+      <li><strong>Why it matters.</strong> For that winter, this book is the only daily temperature record for South Haven we know of; the town's digitized official record starts in September 1895. The same chain (find the scan, read it with AI, check it against physics, check the archives) can turn other scanned but unread station logs into climate data.</li>
+      <li><strong>How sure we are.</strong> The check is independent: the reconstruction uses only air pressure, and the log has no barometer. Older official sheets for South Haven (1872 and 1889) survive as unread images, and the keeper's weekly reports to the US Signal Service survive only on paper, so the record is new to the digitized archive, which is all we claim.</li>
+    </ul>
+  </div>
   <p class="byline">By Roy Bernheim, working with AI agents. The approach, the judgment, and any mistakes are his.</p>
   <p class="byline" style="margin-top:.3rem">Hidden Tide &#183; the logbook, archive edition &#183; 2026</p>
+  <p class="byline" style="margin-top:.3rem">Updated 1 December 2026: key points at the top, in plain language, and the opening now leads with the day-to-day match.</p>
 </div></header>
-
-<section><div class="wrap">
-  <div class="tldr">
-    <p style="margin-top:0"><strong>The one-paragraph version.</strong> On the coast of Oregon and the shore of Lake Michigan, lighthouse keepers logged the weather by hand for decades. Almost none of it has been read into a computer. We pointed an AI at the scans. On a book that <em>did</em> have a human transcription, it matched 14 days out of 14. Then we did the real thing: a book nobody had ever transcribed, where the only way to know if the machine read right is to ask the physics. It read right. Four AI readers took an entire 1884-85 logbook and recovered <strong>122 days of daily temperature</strong>; against an independent reanalysis the reconstruction lands at <strong>r = 0.90</strong>, and <strong>r = 0.78</strong> for the day-to-day weather with the seasons stripped out. And the record is new to the digitized climate archive: it runs about a decade before the town's digitized official record begins. The only earlier official sheets (three months from 1872, one from 1889) still sit unread as images.</p>
-  </div>
-</div></section>
 
 <section><div class="wrap">
   <h2><span class="num">00</span>The longest diary nobody reads</h2>
   <p>The premise of <a href="/index.html#newly">idea number one</a> is almost annoying in its simplicity. For a century and a half, keepers at fixed stations wrote the weather down, faithfully, every watch: the wind, the sea, the sky, and often a thermometer reading in the margin. It is arguably the most stable network of ocean-edge observers ever assembled. And it is nearly unusable, because it is <em>handwriting</em>, on paper, in archives, and reading a room full of cursive has always cost more human hours than anyone would spend.</p>
-  <p>That is exactly the kind of wall that just fell over. An AI can read the cursive now. The bottleneck was never the science. It was that nobody had read the paper.</p>
-  <p class="pull">A migration is a measurement. A keeper's diary is an instrument. Neither filed a report you could load.</p>
+  <p>An AI can read the cursive now, which removes the bottleneck: the hours it takes to read the paper.</p>
 </div></section>
 
 <section><div class="wrap">
@@ -159,10 +161,10 @@
   <p>Four AI readers went through the ledger leaves in parallel, pulling each daily temperature into a structured record and flagging any digit they were unsure of. We stitched it into one continuous series and threw it at the reanalysis: December 1884 through the end of April 1885, deep winter to spring, from eighteen below to seventy above.</p>
   <div class="grid3">
     <div class="stat"><div class="big">122 days</div><div class="lbl">of daily temperature recovered from the handwriting; 117 of 122 daily readings high-confidence (96%)</div></div>
-    <div class="stat"><div class="big">r = 0.90</div><div class="lbl">the whole reconstruction vs independent reanalysis (captures the winter-to-spring warming)</div></div>
-    <div class="stat"><div class="big">r = 0.78</div><div class="lbl">the day-to-day <em>weather</em>, seasonal cycle removed - the honest "did it catch the storms" number</div></div>
+    <div class="stat"><div class="big">r = 0.78</div><div class="lbl">the day-to-day <em>weather</em>, seasonal cycle removed: the number that shows the readers caught the cold snaps and thaws</div></div>
+    <div class="stat"><div class="big">r = 0.90</div><div class="lbl">the whole series vs independent reanalysis, mostly the winter-to-spring warming that any thermometer would show</div></div>
   </div>
-  <p>The mid-February plunge to eighteen below, the March swings, the surge into the seventies at the end of April: all of it, read off a keeper's hand, lands on the independent line. And a fact fell out of the reading itself - the keeper only wrote a daily temperature from December through April, then switched to narrative. You learn that by reading it, not by assuming it.</p>
+  <p>The mid-February plunge to eighteen below, the March swings, the surge into the seventies at the end of April: all of it, read off a keeper's hand, lands on the independent line. And a fact fell out of the reading itself - the keeper only wrote a daily temperature from December through April, then switched to narrative.</p>
   <p class="pull">A hundred and twenty-two days of weather, written by a man in 1885, read by a machine in 2026, confirmed by the physics in between.</p>
 </div></section>
 
@@ -171,8 +173,8 @@
   <p>Honesty is the only currency the Guide respects, so we went looking for reasons this is less than it seems. Two questions: had anyone read this book before, and is our physics check actually independent?</p>
   <div class="honest">
     <ul>
-      <li style="margin-top:0"><strong>This book was never read for science.</strong> The digitized keeper journals are images only, no transcription, zero scientific citations. (One <em>different</em> companion volume, a ship register, was turned into a dataset once - not these temperature journals.) As far as any public record shows, this AI reading is the first structured extraction of the book's temperatures.</li>
-      <li><strong>The check is genuinely independent.</strong> The reanalysis assimilates only surface <em>pressure</em>, never temperature - and the log has no barometer anyway. So the temperature we validated could not have leaked into the reanalysis by any route. The agreement is real, not circular.</li>
+      <li style="margin-top:0"><strong>No one had read this book for science.</strong> The digitized keeper journals are images only, no transcription, zero scientific citations. (One <em>different</em> companion volume, a ship register, was turned into a dataset once; these temperature journals were left as images.) As far as any public record shows, this AI reading is the first structured extraction of the book's temperatures.</li>
+      <li><strong>The check is genuinely independent.</strong> The reanalysis assimilates only surface <em>pressure</em>, never temperature - and the log has no barometer anyway. So the temperature we validated could not have leaked into the reanalysis by any route, so the agreement is independent evidence.</li>
       <li><strong>It is genuinely early.</strong> The town's digitized official thermometer record starts in <em>September 1895</em>, and the nearest digitized station in the region in 1893. This log is 1884-85. GHCN-Daily, GHCN-Monthly and the NOAA station registry hold no South Haven temperature before 1895. Older official sheets do exist on paper (South Haven 1872 and 1889, Benton Harbor 1887 to 1889) as unread images in NOAA's FORTS inventory, and none of them covers the winter of 1884-85. For that winter, this book is the only daily record we know of.</li>
       <li><strong>The one thing we cannot fully close:</strong> the keeper mailed weekly reports to the US Signal Service. Those aggregate pages survive in paper archives, undigitized. So we say, precisely: in the accessible digitized record, this winter's South Haven temperature exists only in this logbook. We will not claim more than that.</li>
     </ul>
@@ -181,7 +183,7 @@
 
 <section><div class="wrap">
   <h2><span class="num">05</span>What it means, and the size of it</h2>
-  <p>One keeper, one winter, one lake town, is a small thing. But it is not the point. The point is that the whole chain ran end to end - <em>find the scanned book, read the handwriting with a machine, reconstruct the record, confirm it against physics, check it against the archives for novelty</em> - and it held. That chain is repeatable. The same rooms of unread paper that made idea number one sound quixotic are exactly the raw material this now turns into data.</p>
+  <p>One keeper, one winter, one lake town, is a small thing. What matters more is that the whole chain ran end to end - <em>find the scanned book, read the handwriting with a machine, reconstruct the record, confirm it against physics, check it against the archives for novelty</em> - and it held. That chain is repeatable. The same rooms of unread paper that made idea number one sound quixotic are exactly the raw material this now turns into data.</p>
   <p>Multiply one keeper by the thousands of digitized-but-unread station-years sitting in maritime museums and national archives, and the "longest weather diary in history" stops being a phrase on a wall and becomes a dataset. The instruments were always there. Someone just had to read the paper.</p>
   <p class="pull">The dead kept better records than we gave them credit for. We finally learned to read their handwriting.</p>
   <p>Don't panic. Bring a held-out set.</p>
